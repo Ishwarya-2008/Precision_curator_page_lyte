@@ -1,0 +1,44 @@
+.lyteOtpInputRootMixin() {
+	@font-family: LatoRegular, sans-serif;
+}
+
+.lyteOtpWrapperMixin() {
+	@gap: var(--lyte-otp-gap);
+}
+
+.lyteOtpCellMixin() {
+	@width: var(--lyte-otp-cell-width);
+	@height: var(--lyte-otp-cell-height);
+	@font-size: var(--lyte-otp-cell-font-size);
+	@border-color: var(--lyte-otp-border-color);
+	@border-radius: var(--lyte-otp-border-radius);
+}
+
+.lyteOtpCellHoverMixin() {
+	@border-color: var(--lyte-otp-border-hover-color);
+}
+
+.lyteOtpCellFocusMixin() {
+	@border-color: var(--lyte-otp-focus-border-color);
+}
+
+.lyteOtpCellDisabledMixin() {
+	@bg: var(--lyte-otp-disabled-bg);
+}
+
+.lyteOtpCellDisabledHoverMixin() {
+	@border-color: var(--lyte-otp-border-color);
+}
+
+.lyteOtpCellInvalidCellMixin() {
+	@border-color: var(--lyte-otp-invalid-border-color);
+}
+
+.lyteOtpCellInvalidCellFocusMixin() {
+	@shadow-color: var(--lyte-otp-invalid-shadow-color);
+}
+
+.lyteOtpSeparatorMixin() {
+	@separator-color: var(--lyte-otp-separator-color);
+	@font-size: var(--lyte-otp-cell-font-size);
+}

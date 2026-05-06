@@ -1,0 +1,491 @@
+lyte-chat-panel {
+	display: block;
+	overflow: hidden;
+}
+
+.lyteChatPanel {
+	display: flex;
+	flex-direction: column;
+	max-height: inherit;
+	background: var(--lyte-chat-bg, #f0f0f0);
+	overflow: hidden;
+	position: relative;
+}
+
+/* ── Feed ── */
+
+.lyteChatFeed {
+	flex: 1;
+	min-height: 0;
+	overflow-y: auto;
+	display: flex;
+	flex-direction: column;
+	gap: var(--lyte-chat-item-gap, 4px);
+}
+
+/* ── Date separator ── */
+
+.lyteChatDateSep {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: sticky;
+	top: 0;
+	z-index: 1;
+	background: var(--lyte-chat-bg, #f0f0f0);
+}
+
+.lyteChatDateLabel {
+	font-size: var(--lyte-chat-date-font-size, 14px);
+	font-weight: var(--lyte-chat-date-font-weight, 700);
+	color: var(--lyte-chat-date-color, #333);
+}
+
+/* ── Chat item ── */
+
+.lyteChatItem {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	gap: var(--lyte-chat-avatar-gap, 10px);
+	margin-bottom: var(--lyte-chat-item-margin, 6px);
+}
+
+.lyteChatItemContinued {
+	margin-top: var(--lyte-chat-continued-margin, 2px);
+}
+
+/* ── Avatar ── */
+
+.lyteChatAvatarWrap {
+	width: var(--lyte-chat-avatar-size, 40px);
+	height: var(--lyte-chat-avatar-size, 40px);
+	flex-shrink: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.lyteChatAvatar {
+	width: var(--lyte-chat-avatar-size, 40px);
+	height: var(--lyte-chat-avatar-size, 40px);
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.lyteChatAvatarInitial {
+	width: var(--lyte-chat-avatar-size, 40px);
+	height: var(--lyte-chat-avatar-size, 40px);
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: var(--lyte-chat-avatar-font-size, 16px);
+	font-weight: 600;
+	background: var(--lyte-chat-avatar-initial-bg, #e0e0e0);
+	color: #fff;
+}
+
+/* ── Typing indicator area (sits outside the feed, above input) ── */
+
+.lyteChatTypingArea {
+	flex-shrink: 0;
+	padding: var(--lyte-chat-typing-area-padding, 4px 0);
+	background: var(--lyte-chat-bg, #f0f0f0);
+}
+
+/* ── Typing indicator ── */
+
+.lyteChatTypingBubble {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	padding: 12px 14px;
+}
+
+.lyteChatTypingDot {
+	width: var(--lyte-chat-typing-dot-size, 7px);
+	height: var(--lyte-chat-typing-dot-size, 7px);
+	border-radius: 50%;
+	background: var(--lyte-chat-typing-dot-color, #aaa);
+	display: inline-block;
+	animation: lyteChatTypingBounce 1.2s infinite ease-in-out;
+}
+
+.lyteChatTypingDot:nth-child(1) {
+	animation-delay: 0s;
+}
+
+.lyteChatTypingDot:nth-child(2) {
+	animation-delay: 0.2s;
+}
+
+.lyteChatTypingDot:nth-child(3) {
+	animation-delay: 0.4s;
+}
+
+@keyframes lyteChatTypingBounce {
+	0%, 60%, 100% {
+		transform: translateY(0);
+		opacity: 0.4;
+	}
+	30% {
+		transform: translateY(-5px);
+		opacity: 1;
+	}
+}
+
+/* ── Bubble ── */
+
+.lyteChatBubble {
+	flex: 1;
+	background: var(--lyte-chat-bubble-bg, #fff);
+	border-radius: var(--lyte-chat-bubble-radius, 8px);
+	padding: var(--lyte-chat-bubble-padding, 10px 14px);
+	min-width: 0;
+	box-shadow: var(--lyte-chat-bubble-shadow, 0 1px 2px rgba(0, 0, 0, 0.06));
+}
+
+.lyteChatSender {
+	display: block;
+	font-size: var(--lyte-chat-sender-font-size, 14px);
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+/* ── Markdown content ── */
+
+.lyteChatMsgContent {
+	font-size: var(--lyte-chat-content-font-size, 14px);
+	color: var(--lyte-chat-content-color, #222);
+	line-height: 1.5;
+	word-break: break-word;
+}
+
+.lyteChatMsgContent p {
+	margin: 0 0 6px;
+}
+
+.lyteChatMsgContent p:last-child {
+	margin-bottom: 0;
+}
+
+.lyteChatMsgContent a {
+	color: var(--lyte-chat-link-color, #1a73e8);
+	text-decoration: none;
+	word-break: break-all;
+}
+
+.lyteChatMsgContent a:hover {
+	text-decoration: underline;
+}
+
+/* ── Timestamp ── */
+
+.lyteChatTime {
+	display: block;
+	text-align: right;
+	font-size: var(--lyte-chat-time-font-size, 11px);
+	color: var(--lyte-chat-time-color, #999);
+	margin-top: 4px;
+}
+
+/* ── User name colors ── */
+
+.lyteChatColor0 {
+	color: var(--lyte-chat-color-0, #7c3aed);
+	background-color: var(--lyte-chat-color-0, #7c3aed);
+}
+
+.lyteChatColor1 {
+	color: var(--lyte-chat-color-1, #e91e8c);
+	background-color: var(--lyte-chat-color-1, #e91e8c);
+}
+
+.lyteChatColor2 {
+	color: var(--lyte-chat-color-2, #0891b2);
+	background-color: var(--lyte-chat-color-2, #0891b2);
+}
+
+.lyteChatColor3 {
+	color: var(--lyte-chat-color-3, #16a34a);
+	background-color: var(--lyte-chat-color-3, #16a34a);
+}
+
+.lyteChatColor4 {
+	color: var(--lyte-chat-color-4, #d97706);
+	background-color: var(--lyte-chat-color-4, #d97706);
+}
+
+.lyteChatColor5 {
+	color: var(--lyte-chat-color-5, #dc2626);
+	background-color: var(--lyte-chat-color-5, #dc2626);
+}
+
+/* Background-color only applies to avatar initials; override for text spans */
+.lyteChatSender.lyteChatColor0,
+.lyteChatSender.lyteChatColor1,
+.lyteChatSender.lyteChatColor2,
+.lyteChatSender.lyteChatColor3,
+.lyteChatSender.lyteChatColor4,
+.lyteChatSender.lyteChatColor5 {
+	background-color: transparent;
+}
+
+/* ── Unread banner ── */
+
+.lyteChatUnreadBanner {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: var(--lyte-chat-unread-padding, 10px 16px);
+	background: var(--lyte-chat-unread-bg, #f5c842);
+	color: var(--lyte-chat-unread-color, #333);
+	font-size: var(--lyte-chat-unread-font-size, 14px);
+	font-weight: 500;
+	cursor: pointer;
+	user-select: none;
+	flex-shrink: 0;
+}
+
+.lyteChatUnreadBanner:hover {
+	background: var(--lyte-chat-unread-hover-bg, #e6b800);
+}
+
+.lyteChatUnreadIcon {
+	font-size: 16px;
+	line-height: 1;
+}
+
+/* ── Input area ── */
+
+.lyteChatInputArea {
+	display: flex;
+	align-items: center;
+	gap: var(--lyte-chat-input-gap, 8px);
+	padding: var(--lyte-chat-input-padding, 10px 16px);
+	background: var(--lyte-chat-input-area-bg, #fff);
+	border-top: 1px solid var(--lyte-chat-input-border-color, #ddd);
+}
+
+.lyteChatFileInput {
+	display: none;
+}
+
+.lyteChatAttachBtn {
+	flex-shrink: 0;
+	width: var(--lyte-chat-attach-size, 32px);
+	height: var(--lyte-chat-attach-size, 32px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.lyteChatAttachBtn button {
+	border: none;
+	background: none;
+	cursor: pointer;
+	font-size: var(--lyte-chat-attach-font-size, 22px);
+	color: var(--lyte-chat-attach-color, #888);
+	padding: 0;
+	line-height: 1;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.lyteChatAttachBtn button:hover {
+	color: var(--lyte-chat-attach-hover-color, #333);
+}
+
+.lyteChatInputField {
+	flex: 1;
+	border: none;
+	outline: none;
+	font-size: var(--lyte-chat-input-font-size, 14px);
+	color: var(--lyte-chat-input-color, #333);
+	background: transparent;
+	font-family: inherit;
+}
+
+.lyteChatInputField::placeholder {
+	color: var(--lyte-chat-input-placeholder-color, #aaa);
+}
+
+/* ── Attachment row (compose area) ── */
+
+.lyteChatAttachmentRow {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--lyte-chat-attach-row-gap, 8px);
+	padding: var(--lyte-chat-attach-row-padding, 8px 16px 0);
+	background: var(--lyte-chat-input-area-bg, #fff);
+	border-top: 1px solid var(--lyte-chat-input-border-color, #ddd);
+}
+
+.lyteChatAttachment {
+	position: relative;
+	width: var(--lyte-chat-attach-thumb-size, 64px);
+	height: var(--lyte-chat-attach-thumb-size, 64px);
+	border-radius: var(--lyte-chat-attach-thumb-radius, 6px);
+	overflow: hidden;
+	border: 1px solid var(--lyte-chat-attach-thumb-border, #ddd);
+	flex-shrink: 0;
+}
+
+.lyteChatAttachPreview {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	cursor: pointer;
+}
+
+.lyteChatAttachFileExt {
+	position: absolute;
+	bottom: 4px;
+	left: 0;
+	right: 0;
+	text-align: center;
+	font-size: var(--lyte-chat-attach-ext-font-size, 10px);
+	font-weight: 700;
+	color: var(--lyte-chat-attach-ext-color, #5c6bc0);
+	letter-spacing: 0.5px;
+	pointer-events: none;
+}
+
+.lyteChatAttachRemoveBtn {
+	position: absolute;
+	top: 2px;
+	right: 2px;
+}
+
+.lyteChatAttachRemoveBtn button {
+	width: var(--lyte-chat-attach-remove-size, 18px);
+	height: var(--lyte-chat-attach-remove-size, 18px);
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.55);
+	border: none;
+	cursor: pointer;
+	color: #fff;
+	font-size: 12px;
+	line-height: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+}
+
+.lyteChatAttachRemoveBtn button:hover {
+	background: rgba(0, 0, 0, 0.8);
+}
+
+/* ── Drag-drop overlay ── */
+
+.lyteChatDropOverlay {
+	position: absolute;
+	inset: 0;
+	background: var(--lyte-chat-drop-overlay-bg, rgba(59, 130, 246, 0.12));
+	border: 2px dashed var(--lyte-chat-drop-border-color, #3b82f6);
+	border-radius: var(--lyte-chat-drop-radius, 8px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 10;
+	pointer-events: none;
+}
+
+.lyteChatDropText {
+	font-size: var(--lyte-chat-drop-font-size, 16px);
+	font-weight: 600;
+	color: var(--lyte-chat-drop-text-color, #3b82f6);
+}
+
+/* ── Files in chat messages ── */
+
+.lyteChatFiles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--lyte-chat-files-gap, 6px);
+	margin-bottom: var(--lyte-chat-files-margin-bottom, 6px);
+}
+
+.lyteChatFile {
+	position: relative;
+	border-radius: var(--lyte-chat-file-radius, 6px);
+	overflow: hidden;
+	border: 1px solid var(--lyte-chat-file-border, #e0e0e0);
+	background: var(--lyte-chat-file-bg, #fafafa);
+}
+
+/* Loading state */
+
+.lyteChatFile.is-loading {
+	width: var(--lyte-chat-file-thumb-size, 80px);
+	height: var(--lyte-chat-file-thumb-size, 80px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--lyte-chat-file-loading-bg, #f0f0f0);
+}
+
+.lyteChatFileLoader {
+	width: 24px;
+	height: 24px;
+	border: 3px solid var(--lyte-chat-file-loader-track, #ddd);
+	border-top-color: var(--lyte-chat-file-loader-color, #3b82f6);
+	border-radius: 50%;
+	animation: lyteChatFileLoaderSpin 0.8s linear infinite;
+	display: block;
+}
+
+@keyframes lyteChatFileLoaderSpin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* Image file thumbnail */
+
+.lyteChatMsgFileImg {
+	display: block;
+	width: var(--lyte-chat-file-thumb-size, 80px);
+	height: var(--lyte-chat-file-thumb-size, 80px);
+	object-fit: cover;
+	cursor: pointer;
+}
+
+/* Non-image file: placeholder + link row */
+
+.lyteChatFile:has(.lyteChatMsgFilePlaceholder) {
+	display: flex;
+	flex-direction: column;
+	width: var(--lyte-chat-file-thumb-size, 80px);
+}
+
+.lyteChatMsgFilePlaceholder {
+	width: 100%;
+	height: var(--lyte-chat-file-thumb-size, 80px);
+	object-fit: contain;
+	cursor: pointer;
+	background: #f5f5f5;
+}
+
+.lyteChatFileLink {
+	display: block;
+	padding: 4px 6px;
+	font-size: var(--lyte-chat-file-link-font-size, 11px);
+	color: var(--lyte-chat-file-link-color, #1a73e8);
+	text-decoration: none;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: var(--lyte-chat-file-thumb-size, 80px);
+}
+
+a.lyteChatFileLink:hover {
+	text-decoration: underline;
+}

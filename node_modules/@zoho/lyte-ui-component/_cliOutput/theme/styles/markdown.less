@@ -1,0 +1,292 @@
+/* Default theme imported */
+
+@import "../themes/default/ui-elements/markdown/markdown.variables.less";
+
+/* Loading theme in configuration */
+
+@import "../config.less";
+
+@import (optional) "../themes/@{markdown}/ui-elements/markdown/markdown.variables.less";
+
+/* rtl files loading */
+
+@import (multiple,optional) "../themes/default/global/@{direction}.less";
+
+@import (multiple,optional) "../themes/@{markdown}/global/@{direction}.less";
+
+/* Loading final tweaks to your variables */
+@import (optional) "../overrides/ui-elements/markdown.variables.less";
+
+.lyteMarkdownOutput {
+	.lyteMarkdownOutputMixin();
+	box-sizing: @box-sizing;
+	font-family: @font-family;
+	color: @color;
+	line-height: @line-height;
+	overflow-wrap: anywhere;
+}
+
+.lyteMarkdownOutput h1,
+.lyteMarkdownOutput h2,
+.lyteMarkdownOutput h3,
+.lyteMarkdownOutput h4,
+.lyteMarkdownOutput h5,
+.lyteMarkdownOutput h6,
+.lyteMarkdownOutput p,
+.lyteMarkdownOutput ul,
+.lyteMarkdownOutput ol,
+.lyteMarkdownOutput li,
+.lyteMarkdownOutput table,
+.lyteMarkdownOutput thead,
+.lyteMarkdownOutput tbody,
+.lyteMarkdownOutput tr,
+.lyteMarkdownOutput th,
+.lyteMarkdownOutput td,
+.lyteMarkdownOutput blockquote,
+.lyteMarkdownOutput details,
+.lyteMarkdownOutput summary,
+.lyteMarkdownOutput code,
+.lyteMarkdownOutput pre,
+.lyteMarkdownOutput mark {
+	.lyteMarkdownOutputStructuralMixin();
+	box-sizing: @box-sizing;
+}
+
+/* Headings */
+.lyteMarkdownOutput h1,
+.lyteMarkdownOutput h2,
+.lyteMarkdownOutput h3,
+.lyteMarkdownOutput h4,
+.lyteMarkdownOutput h5,
+.lyteMarkdownOutput h6 {
+	.lyteMarkdownOutputHeadingsMixin();
+	margin: @margin;
+	line-height: @line-height;
+	font-weight: @font-weight;
+	color: @color;
+}
+
+.lyteMarkdownOutput h3 {
+	.lyteMarkdownOutputH3Mixin();
+	font-size: @font-size;
+}
+
+.lyteMarkdownOutput h4 {
+	.lyteMarkdownOutputH4Mixin();
+	font-size: @font-size;
+}
+
+.lyteMarkdownOutput h5 {
+	.lyteMarkdownOutputH5Mixin();
+	font-size: @font-size;
+}
+
+.lyteMarkdownOutput hr {
+	.lyteMarkdownOutputHrMixin();
+	border: @border;
+	border-top: @border-top;
+	margin: @margin;
+}
+
+/* Paragraphs & lists */
+.lyteMarkdownOutput p {
+	.lyteMarkdownOutputPMixin();
+	margin: @margin;
+}
+
+.lyteMarkdownOutput ul,
+.lyteMarkdownOutput ol {
+	.lyteMarkdownOutputUlOlMixin();
+	margin: @margin;
+	padding: @padding;
+}
+
+.lyteMarkdownOutput li {
+	.lyteMarkdownOutputLiMixin();
+	margin: @margin;
+}
+
+/* Task list (generated checkboxes) */
+.lyteMarkdownOutput .lyteTaskListItem {
+	.lyteMarkdownOutputTaskListItemMixin();
+	list-style: @list-style;
+	margin: @margin;
+	display: @display;
+	gap: @gap;
+	align-items: @align-items;
+}
+
+.lyteMarkdownOutput .lyteTaskListItem>input[type="checkbox"] {
+	.lyteMarkdownOutputTaskListItemInputCheckboxMixin();
+	margin-top: @margin-top;
+	width: @width;
+	height: @height;
+	border-radius: @border-radius;
+	border: @border;
+	background: @background;
+	appearance: none;
+	-webkit-appearance: none;
+	outline: none;
+}
+
+.lyteMarkdownOutput .lyteTaskListItem>input[type="checkbox"]:checked {
+	.lyteMarkdownOutputTaskListItemInputCheckboxCheckedMixin();
+	background: @background;
+	border-color: @border-color;
+}
+
+.lyteMarkdownOutput .lyteTaskListItem>input[type="checkbox"]:checked::after {
+	.lyteMarkdownOutputTaskListItemInputCheckboxCheckedAfterMixin();
+	content: @content;
+	display: @display;
+	width: @width;
+	height: @height;
+	border-left: @border-left;
+	border-bottom: @border-bottom;
+	transform: @transform;
+	margin: @margin;
+}
+
+/* Inline emphasis helpers */
+.lyteMarkdownOutput code {
+	.lyteMarkdownOutputCodeMixin();
+	background: @background;
+	color: @color;
+	padding: @padding;
+	border-radius: @border-radius;
+	border: @border;
+	font-size: @font-size;
+}
+
+.lyteMarkdownOutput pre {
+	.lyteMarkdownOutputPreMixin();
+	background: @background;
+	color: @color;
+	padding: @padding;
+	border-radius: @border-radius;
+	overflow-x: @overflow-x;
+	border: @border;
+}
+
+.lyteMarkdownOutput pre code {
+	.lyteMarkdownOutputPreCodeMixin();
+	border: @border;
+	background: @background;
+	padding: @padding;
+	color: @color;
+}
+
+.lyteMarkdownOutput mark {
+	.lyteMarkdownOutputMarkMixin();
+	background: @background;
+	color: @color;
+	padding: @padding;
+	border-radius: @border-radius;
+	border: @border;
+}
+
+/* Blockquote */
+.lyteMarkdownOutput blockquote {
+	.lyteMarkdownOutputBlockquoteMixin();
+	margin: @margin;
+	padding: @padding;
+	border-left: @border-left;
+	background: @background;
+	border-radius: @border-radius;
+}
+
+.lyteMarkdownOutput blockquote p {
+	.lyteMarkdownOutputBlockquotePMixin();
+	margin: @margin;
+}
+
+/* Tables */
+.lyteMarkdownOutput table {
+	.lyteMarkdownOutputTableMixin();
+	width: @width;
+	border-collapse: @border-collapse;
+	border-spacing: @border-spacing;
+	margin: @margin;
+	background: @background;
+	border: @border;
+	border-radius: @border-radius;
+	overflow: @overflow;
+}
+
+.lyteMarkdownOutput thead th {
+	.lyteMarkdownOutputTheadThMixin();
+	text-align: @text-align;
+	padding: @padding;
+	font-size: @font-size;
+	font-weight: @font-weight;
+	color: @color;
+	background: @background;
+	border-bottom: @border-bottom;
+}
+
+.lyteMarkdownOutput tbody td {
+	.lyteMarkdownOutputTbodyTdMixin();
+	padding: @padding;
+	font-size: @font-size;
+	color: @color;
+	border-bottom: @border-bottom;
+	vertical-align: @vertical-align;
+}
+
+.lyteMarkdownOutput tbody tr:last-child td {
+	.lyteMarkdownOutputTbodyTrLastChildTdMixin();
+	border-bottom: @border-bottom;
+}
+
+.lyteMarkdownOutput tbody tr:nth-child(even) td {
+	.lyteMarkdownOutputTbodyTrNthChildEvenTdMixin();
+	background: @background;
+}
+
+/* Links */
+.lyteMarkdownOutput a {
+	.lyteMarkdownOutputAMixin();
+	color: @color;
+	text-decoration: @text-decoration;
+	text-underline-offset: @text-underline-offset;
+}
+
+.lyteMarkdownOutput a:hover {
+	.lyteMarkdownOutputAHoverMixin();
+	filter: @filter;
+}
+
+/* Details / collapsible */
+.lyteMarkdownOutput details {
+	.lyteMarkdownOutputDetailsMixin();
+	margin: @margin;
+}
+
+.lyteMarkdownOutput details>summary {
+	.lyteMarkdownOutputDetailsSummaryMixin();
+	cursor: @cursor;
+	user-select: @user-select;
+	padding: @padding;
+	background: @background;
+	border: @border;
+	border-radius: @border-radius;
+	font-weight: @font-weight;
+	color: @color;
+}
+
+.lyteMarkdownOutput details>summary::marker {
+	.lyteMarkdownOutputDetailsSummaryMarkerMixin();
+	color: @color;
+}
+
+.lyteMarkdownOutput details[open]>summary {
+	.lyteMarkdownOutputDetailsOpenSummaryMixin();
+	border-color: @border-color;
+	background: @background;
+}
+
+.lyteMarkdownOutput details>ul {
+	.lyteMarkdownOutputDetailsUlMixin();
+	margin-top: @margin-top;
+	margin-bottom: @margin-bottom;
+}

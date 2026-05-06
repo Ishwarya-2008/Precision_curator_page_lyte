@@ -1,0 +1,46 @@
+.lyteOtpInputRootMixin() {
+	@font-family: @primaryFont;
+}
+
+.lyteOtpWrapperMixin() {
+	@gap: 8px;
+}
+
+.lyteOtpCellMixin() {
+	@width: 40px;
+	@height: 48px;
+	@font-size: @lyteOtpInputFontSize;
+	@border-color: @lyteOtpInputBorderColor;
+	@border-radius: @lyteOtpInputBorderRadius;
+	@bg: @lyteOtpInputBg;
+	@color: @lyteOtpInputTextColor;
+}
+
+.lyteOtpCellHoverMixin() {
+	@border-color: @lyteOtpInputBorderHoverColor;
+}
+
+.lyteOtpCellFocusMixin() {
+	@border-color: @lyteOtpInputFocusBorderColor;
+}
+
+.lyteOtpCellDisabledMixin() {
+	@bg: @lyteOtpInputDisabledBg;
+}
+
+.lyteOtpCellDisabledHoverMixin() {
+	@border-color: @lyteOtpInputBorderColor;
+}
+
+.lyteOtpCellInvalidCellMixin() {
+	@border-color: #d93025;
+}
+
+.lyteOtpCellInvalidCellFocusMixin() {
+	@shadow-color: rgba(217, 48, 37, 0.2);
+}
+
+.lyteOtpSeparatorMixin() {
+	@separator-color: #666;
+	@font-size: 20px;
+}

@@ -1,0 +1,339 @@
+<template tag-name="lyte-font-library">
+    <lyte-menu lt-prop-freeze="false" lt-prop-query="[data-submenuquery='{{itemQuery}}']" class="variantsSubMenu" lt-prop-yield="true" lt-prop-event="mouseenter" lt-prop-position="right">
+        <template is="registerYield" yield-name="yield">
+            <lyte-menu-body class="lyteFontLibraryVariantsSubMenuBody">
+                <% variantsSubMenu.forEach(function(variant){ %>
+                    <lyte-menu-item onClick="{{action('selectFontVariant',fontBeingHovered,variant,event)}}" data-value="{{variant.key}}" style="font-family:'{{fontBeingHovered.name}}', sans-serif; font-weight: {{variant.weight}}; font-style: {{variant.style}};">
+                        <lyte-menu-label>{{variant.label}}</lyte-menu-label>
+                    </lyte-menu-item>
+                <% }) %>
+            </lyte-menu-body>
+        </template>
+    </lyte-menu>
+    <div class="lyteFontLibraryDropdownWrap">
+        <lyte-dropdown lt-prop-allow-focusable-elements="true" lt-prop-active-element="#{{inputId}} input" class="lyteFontLibraryDropdown" on-open="{{method('emptySearch')}}">
+            <template is="registerYield" yield-name="yield">
+                <lyte-drop-button>
+                    {{if(selectedFontName,selectedFontName,lyteUiI18n('lyte.fontlibrary.select_font'))}}
+                </lyte-drop-button>
+                <lyte-drop-box class="lyteFontLibraryDropdownBox">
+                    <lyte-drop-header>
+                        <div class="lyteFontLibraryDropHeader">
+                            <lyte-search
+                                id="{{inputId}}"
+                                class="lyteFontLibraryDropdownSearch"
+                                lt-prop-placeholder="{{lyteUiI18n('lyte.fontlibrary.search')}}"
+                                lt-prop-appearance="box"
+                                lt-prop-query-selector='{"scope": "[data-body-id=\"{{bodyId}}\"]", "search": "lyte-drop-item", "target": "lyte-drop-item", "related": "lyte-drop-label, .lyteFontLibrarySectionHeader" }'>
+                            </lyte-search>
+                            <div class="lyteFontLibraryViewToggle">
+                                <span class="lyteFontLibraryViewButton {{if(dropdownView == 'list','is-active','')}}" onclick="{{action('setDropdownView','list')}}">
+                                    <span class="lyteFontLibraryTabIcon lyteFontLibraryListIcon"></span>
+                                </span>
+                                <span class="lyteFontLibraryViewButton {{if(dropdownView == 'grid','is-active','')}}" onclick="{{action('setDropdownView','grid')}}">
+                                    <span class="lyteFontLibraryTabIcon lyteFontLibraryGridIcon"></span>
+                                </span>
+                            </div>
+                        </div>
+                    </lyte-drop-header>
+                    <lyte-drop-body data-body-id="{{bodyId}}" class="lyteFontLibraryDropdownBody">
+                        <template lyte-if="{{dropdownView == 'list'}}">
+                            <% if(recentFontsList.length > 0){ %>
+                                <lyte-drop-group>
+                                    <lyte-drop-label class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.recent_fonts')}}</lyte-drop-label>
+                                    <% recentFontsList.forEach(function(font){ %>
+                                        <lyte-drop-item onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-value="{{font.name}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};">
+                                            {{if(font.displayLabel,font.displayLabel,font.name)}}
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryVariantChevron"></span>
+                                            <% } %>
+                                        </lyte-drop-item>
+                                    <% }) %>
+                                </lyte-drop-group>
+                            <% } %>
+                            <% if(themeFontsList.length > 0){ %>
+                                <lyte-drop-group>
+                                    <lyte-drop-label class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.theme_fonts')}}</lyte-drop-label>
+                                    <% themeFontsList.forEach(function(font){ %>
+                                        <lyte-drop-item onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-value="{{font.name}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};">
+                                            {{if(font.displayLabel,font.displayLabel,font.name)}}
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryVariantChevron"></span>
+                                            <% } %>
+                                        </lyte-drop-item>
+                                    <% }) %>
+                                </lyte-drop-group>
+                            <% } %>
+                            <% if(myFontsList.length > 0){ %>
+                                <lyte-drop-group>
+                                    <div class="lyteFontLibraryMyFontsFooter">
+                                        <lyte-drop-label class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.my_fonts')}}</lyte-drop-label>
+                                    </div>
+                                    <% myFontsList.forEach(function(font){ %>
+                                        <lyte-drop-item onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-value="{{font.name}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};">
+                                            {{if(font.displayLabel,font.displayLabel,font.name)}}
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryVariantChevron"></span>
+                                            <% } %>
+                                        </lyte-drop-item>
+                                    <% }) %>
+                                </lyte-drop-group>
+                            <% } %>
+                            <lyte-drop-group>
+                                <div class="lyteFontLibraryMyFontsFooter">
+                                    <lyte-drop-label class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.default_fonts')}}</lyte-drop-label>
+                                    <span class="lyteFontLibraryFooterAction" onclick="{{action('openModal')}}">{{lyteUiI18n('lyte.fontlibrary.add_fonts')}}</span>
+                                </div>
+                                <% ltPropDefaultFonts.forEach(function(font){ %>
+                                    <lyte-drop-item onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-value="{{font.name}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};">
+                                        {{if(font.displayLabel,font.displayLabel,font.name)}}
+                                        <% if(font.variants && font.variants.length > 1){ %>
+                                            <span class="lyteFontLibraryVariantChevron"></span>
+                                        <% } %>
+                                    </lyte-drop-item>
+                                <% }) %>
+                                <% if(ltPropDefaultFonts.length === 0){ %>
+                                    <div class="lyteFontLibraryEmpty">{{lyteUiI18n('lyte.fontlibrary.no_fonts_found')}}</div>
+                                <% } %>
+                            </lyte-drop-group>
+                        </template>
+                        <template lyte-if="{{dropdownView == 'grid'}}">
+                            <div class="lyteFontLibraryDropGrid">
+                            <% if(recentFontsList.length> 0){ %>
+                                <div class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.recent_fonts')}}</div>
+                                <div class="lyteFontLibraryCardGrid">
+                                    <% recentFontsList.forEach(function(font){ %>
+                                        <div class="lyteFontLibraryCard" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};" onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}">
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryCardChevron"></span>
+                                            <% } %>
+                                            <div class="lyteFontLibraryCardTitle">{{if(font.displayLabel,font.displayLabel,font.name)}}</div>
+                                            <div class="lyteFontLibraryCardPreview">{{lyteUiI18n('lyte.fontlibrary.preview_text')}}</div>
+                                        </div>
+                                    <% }) %>
+                                </div>
+                            <% } %>
+                                <div class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.theme_fonts')}}</div>
+                                <div class="lyteFontLibraryCardGrid">
+                                    <% themeFontsList.forEach(function(font){ %>
+                                        <div class="lyteFontLibraryCard" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};" onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}">
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryCardChevron"></span>
+                                            <% } %>
+                                            <div class="lyteFontLibraryCardTitle">{{if(font.displayLabel,font.displayLabel,font.name)}}</div>
+                                            <div class="lyteFontLibraryCardPreview">{{lyteUiI18n('lyte.fontlibrary.preview_text')}}</div>
+                                        </div>
+                                    <% }) %>
+                                </div>
+                                <div class="lyteFontLibraryMyFontsFooter">
+                                    <div class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.my_fonts')}}</div>
+                                    <span class="lyteFontLibraryFooterAction" onclick="{{action('openModal')}}">{{lyteUiI18n('lyte.fontlibrary.add_fonts')}}</span>
+                                </div>
+                                <div class="lyteFontLibraryCardGrid">
+                                    <% myFontsList.forEach(function(font){ %>
+                                        <div class="lyteFontLibraryCard" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};" onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}">
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryCardChevron"></span>
+                                            <% } %>
+                                            <div class="lyteFontLibraryCardTitle">{{if(font.displayLabel,font.displayLabel,font.name)}}</div>
+                                            <div class="lyteFontLibraryCardPreview">{{lyteUiI18n('lyte.fontlibrary.preview_text')}}</div>
+                                        </div>
+                                    <% }) %>
+                                    <!-- <% if(myFontsList.length === 0){ %>
+                                        <div class="lyteFontLibraryEmpty">{{lyteUiI18n('lyte.fontlibrary.no_my_fonts')}}</div>
+                                    <% } %> -->
+                                </div>
+                                <div class="lyteFontLibrarySectionHeader">{{lyteUiI18n('lyte.fontlibrary.default_fonts')}}</div>
+                                <div class="lyteFontLibraryCardGrid">
+                                    <% ltPropDefaultFonts.forEach(function(font){ %>
+                                        <div class="lyteFontLibraryCard" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};" onmouseenter="{{action('setVariant',font)}}" data-submenuquery="{{if(font.variants && font.variants.length > 1,itemQuery,'')}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectDropdownFont',font,event)}}">
+                                            <% if(font.variants && font.variants.length > 1){ %>
+                                                <span class="lyteFontLibraryCardChevron"></span>
+                                            <% } %>
+                                            <div class="lyteFontLibraryCardTitle">{{if(font.displayLabel,font.displayLabel,font.name)}}</div>
+                                            <div class="lyteFontLibraryCardPreview">{{lyteUiI18n('lyte.fontlibrary.preview_text')}}</div>
+                                        </div>
+                                    <% }) %>
+                                </div>
+                            </div>
+                        </template>
+                    </lyte-drop-body>
+                </lyte-drop-box>
+            </template>
+        </lyte-dropdown>
+    </div>
+    <lyte-modal
+        class="lyteFontLibraryModal"
+        lt-prop-show-close-button="false"
+        lt-prop-width="850px"
+        lt-prop-height="480px"
+        lt-prop-freeze="true"
+        on-before-close = "{{method('onBeforeModalClose')}}"
+        on-show="{{method('onModalShow')}}"
+        lt-prop-wrapper-class="lyteFontLibraryModalOpen lyteFontLibraryModalWrapper"
+        lt-prop-show="{{lbind(ltPropShow)}}">
+        <template is="registerYield" yield-name="modal">
+            <lyte-modal-header class="lyteFontLibraryHeader">
+                <span class="lyteFontLibraryTitle">{{lyteUiI18n('lyte.fontlibrary.font_library')}}</span>
+                <%if(showAaPanel){%>
+                    <span class="lyteSelectedFontTitle">{{if(selectedFont,selectedFont.name,'')}}</span>
+                <%}%>
+                <span class="lyteFontLibraryClose" onclick="{{action('closeModal')}}"></span>
+            </lyte-modal-header>
+            <lyte-modal-content class="lyteFontLibraryContent">
+                <div class="lyteFontLibraryListView">
+                    <div class="lyteFontLibrarySidebar">
+                        <lyte-input
+                            lt-prop-type="search"
+                            id="{{sidebarInputId}}"
+                            lt-prop-placeholder="{{lyteUiI18n('lyte.fontlibrary.search')}}"
+                            lt-prop-appearance="box"
+                            on-value-change="{{method('searchElements', event)}}">
+                        </lyte-input>
+                        <div class="lyteFontLibraryNav">
+                            <div class="lyteFontLibraryNavItem {{if(selectedCategory == 'my','is-active','')}}" onclick="{{action('selectCategory','my')}}">
+                                <span>{{lyteUiI18n('lyte.fontlibrary.my_fonts')}}</span>
+                                <span class="lyteFontLibraryCount">{{myFontsList.length}}</span>
+                            </div>
+                            <div class="lyteFontLibraryNavItem {{if(selectedCategory == 'all','is-active','')}}" onclick="{{action('selectCategory','all')}}">
+                                <span>{{lyteUiI18n('lyte.fontlibrary.all_fonts')}}</span>
+                            </div>
+                            <% categories.forEach(function(cat){ %>
+                                <div class="lyteFontLibraryNavItem {{if(selectedCategory == cat.id,'is-active','')}}" onclick="{{action('selectCategory',cat.id)}}">
+                                    <span>{{if(cat.id == 'others', lyteUiI18n('lyte.fontlibrary.others'), cat.label)}}</span>
+                                </div>
+                            <% }) %>
+                        </div>
+                        <div class="lyteFontLibraryLanguage">
+                            <lyte-dropdown class="lyteFontLibraryLanguageDropdown" on-option-selected="{{method('selectLanguage')}}">
+                                <template is="registerYield" yield-name="yield">
+                                    <lyte-drop-box>
+                                        <lyte-drop-body>
+                                            <% ltPropLanguageOptions.forEach(function(option){ %>
+                                                <lyte-drop-item data-value="{{option}}">{{if(option == 'all', lyteUiI18n('lyte.fontlibrary.all_languages'), option)}}</lyte-drop-item>
+                                            <% }) %>
+                                        </lyte-drop-body>
+                                    </lyte-drop-box>
+                                </template>
+                            </lyte-dropdown>
+                        </div>
+                    </div>
+                    <div class="lyteFontLibraryFontList" onscroll="{{action('onFontListScroll', event)}}">
+                        <% if(selectedCategory == 'my'){ %>
+                            <div class="lyteFontLibraryMyFontsHeader">
+                                <button class="lyteFontLibraryRemoveAll {{if(myFontsList.length == 0,'is-disabled','')}}" onclick="{{action('removeAllMyFonts', event)}}">
+                                    {{lyteUiI18n('lyte.fontlibrary.remove_all')}}
+                                </button>
+                            </div>
+                        <% } %>
+                        <% visibleFonts.forEach(function(font){ %>
+                            <div class="lyteFontLibraryFontRow {{lyteUiMyFontClass(font,myFontsList)}} {{if(selectedFont.name == font.name, 'lyteFocusedFont', '')}} {{lyteUiIsInArray(font, myFontsList, 'name') ? 'lyteAppliedFont' : ''}}" data-font-name="{{font.name}}" data-font-url="{{if(font.url,font.url,font.cssUrl)}}" data-font-weight="{{font.displayWeight}}" data-font-style="{{font.displayStyle}}" onclick="{{action('selectFont',font.name)}}">
+                                <span class="lyteFontLibraryFontName" style="font-family:'{{font.name}}', sans-serif; font-weight: {{font.displayWeight}}; font-style: {{font.displayStyle}};">{{font.name}}</span>
+                                <% if(lyteUiIsInArray(font, myFontsList, 'name' )){ %>
+                                    <span class="lyteFontLibraryRemoveIcon" onclick="{{action('removeFromMyFonts',font.name,event)}}"></span>
+                                <% } else { %>
+                                    <span class="lyteFontLibraryAddIcon" onclick="{{action('addToMyFonts',font.name,event)}}">+</span>
+                                <% } %>
+                            </div>
+                        <% }) %>
+                        <% if(filteredFonts.length === 0){ %>
+                            <div class="lyteFontLibraryEmpty">{{lyteUiI18n('lyte.fontlibrary.no_fonts_found')}}</div>
+                        <% } %>
+                    </div>
+                    <div class="lyteFontLibraryDetails">
+                        <template lyte-if="{{!lyteUiIsEmptyObject(selectedFont)}}">
+                            <div class="lyteFontLibraryDetailsHeader">
+                                <div class="lyteFontLibraryDetailsTitle">{{selectedFont.name}}</div>
+                                <div class="lyteFontLibraryDetailsControls">
+                                    <lyte-dropdown class="lyteFontLibraryVariantDropdown" on-option-selected="{{action('selectVariant')}}">
+                                        <template is="registerYield" yield-name="yield">
+                                            <lyte-drop-button style="font-family:'{{selectedFont.name}}', sans-serif; font-weight: {{selectedVariantWeight}}; font-style: {{selectedVariantStyle}};">
+                                                {{selectedVariantLabel}}
+                                            </lyte-drop-button>
+                                            <lyte-drop-box>
+                                                <lyte-drop-body>
+                                                    <% variantOptions.forEach(function(variant){ %>
+                                                        <lyte-drop-item data-value="{{variant.key}}" style="font-family:'{{selectedFont.name}}', sans-serif; font-weight: {{variant.weight}}; font-style: {{variant.style}};">{{variant.label}}</lyte-drop-item>
+                                                    <% }) %>
+                                                </lyte-drop-body>
+                                            </lyte-drop-box>
+                                        </template>
+                                    </lyte-dropdown>
+                                    <span class="lyteFontLibraryAaToggle {{if(showAaPanel,'is-active','')}}" onclick="{{action('toggleAaPanel')}}"></span>
+                                </div>
+                            </div>
+
+                            <lyte-input lt-prop-class="lyteFontLibraryPreviewTextarea"
+                                lt-prop-placeholder="{{lyteUiI18n('lyte.fontlibrary.preview_text')}}"
+                                lt-prop-style="font-family:'{{selectedFont.name}}', sans-serif; font-weight: {{selectedVariantWeight}}; font-style: {{selectedVariantStyle}};"
+                                lt-prop-value="{{userPreviewText}}" lt-prop-type='textarea'
+                                lt-prop-text-area-resize=' { "vertical" : false , "horizontal" : false }' lt-prop-appearance='flat'
+                                on-blur="{{method('onBlur')}}" on-value-change="{{method('aaPanelValueChanged')}}"
+                                on-focus="{{method('onFocus')}}"></lyte-input>
+                        </template>
+                        <template lyte-if="{{lyteUiIsEmptyObject(selectedFont)}}">
+                            <div class="lyteFontLibraryPlaceholder">{{lyteUiI18n('lyte.fontlibrary.select_font_details')}}</div>
+                        </template>
+                        <div class="lyteFontLibraryInfoPanel {{if(showInfoPanel,'is-open','')}}">
+                            <div class="lyteFontLibraryInfoPanelHeader">
+                                <span class="lyteFontLibraryInfoPanelTitle">{{if(selectedFont,selectedFont.name,'')}}</span>
+                                <span class="lyteFontLibraryInfoPanelIcon" onclick="{{action('toggleInfoPanel')}}"></span>
+                            </div>
+                            <div class="lyteFontLibraryInfoPanelBody">
+                                <div class="lyteFontLibraryInfoRow">
+                                    <span class="lyteFontLibraryInfoLabel">{{lyteUiI18n('lyte.fontlibrary.font_family')}}</span>
+                                    <span class="lyteFontLibraryInfoValue">{{if(selectedFont,selectedFont.name,'')}}</span>
+                                </div>
+                                <div class="lyteFontLibraryInfoRow">
+                                    <span class="lyteFontLibraryInfoLabel">{{lyteUiI18n('lyte.fontlibrary.category')}}</span>
+                                    <span class="lyteFontLibraryInfoValue">{{if(infoCategoryId == 'others', lyteUiI18n('lyte.fontlibrary.others'), if(infoCategoryLabel,infoCategoryLabel,'-'))}}</span>
+                                </div>
+                                <div class="lyteFontLibraryInfoRow">
+                                    <span class="lyteFontLibraryInfoLabel">{{lyteUiI18n('lyte.fontlibrary.font_variants')}}</span>
+                                    <span class="lyteFontLibraryInfoValue">{{if(infoVariantsText,infoVariantsText,'-')}}</span>
+                                </div>
+                                <div class="lyteFontLibraryInfoRow">
+                                    <span class="lyteFontLibraryInfoLabel">{{lyteUiI18n('lyte.fontlibrary.languages')}}</span>
+                                    <span class="lyteFontLibraryInfoValue">{{if(infoLanguagesText,infoLanguagesText,'-')}}</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="lyteFontLibraryInfoToggle {{if(showInfoPanel,'is-active','')}}"
+                            onclick="{{action('toggleInfoPanel')}}"></span>
+                    </div>
+                    <div class="lyteFontLibraryAaPanel {{if(showAaPanel,'is-open','is-closed')}}">
+                            <button class="lyteFontLibraryAaBack" onclick="{{action('toggleAaPanel')}}"></button>
+                        <div class="lyteFontLibraryAaPanelBody">
+                            <div class="lyteFontLibraryAaControls">
+                                <lyte-dropdown class="lyteFontLibraryAaVariantDropdown" on-option-selected="{{action('selectAaVariant')}}">
+                                    <template is="registerYield" yield-name="yield">
+                                        <lyte-drop-button style="font-family:'{{if(selectedFont,selectedFont.name,'')}}', sans-serif; font-weight: {{selectedVariantWeight}}; font-style: {{selectedVariantStyle}};">
+                                            {{selectedVariantLabel}}
+                                        </lyte-drop-button>
+                                        <lyte-drop-box>
+                                            <lyte-drop-body>
+                                                <% variantOptions.forEach(function(variant){ %>
+                                                    <lyte-drop-item data-value="{{variant.key}}" style="font-family:'{{if(selectedFont,selectedFont.name,'')}}', sans-serif; font-weight: {{variant.weight}}; font-style: {{variant.style}};">{{variant.label}}</lyte-drop-item>
+                                                <% }) %>
+                                            </lyte-drop-body>
+                                        </lyte-drop-box>
+                                    </template>
+                                </lyte-dropdown>
+                            <span class="lyteFontLibraryAaPanelAa" onclick="{{action('toggleAaPanel')}}"></span>
+                            </div>
+                            <% previewSizes.forEach(function(size){ %>
+                                <div class="lyteFontLibraryAaRow">
+                                    <span class="lyteFontLibraryAaSize">{{size}}</span>
+                                    <span class="lyteFontLibraryAaSample" style="font-family:'{{if(selectedFont,selectedFont.name,'')}}', sans-serif; font-weight: {{selectedVariantWeight}}; font-style: {{selectedVariantStyle}}; font-size: {{size}}px;">
+                                        <!-- {{if(userPreviewText,userPreviewText,lyteUiI18n('lyte.fontlibrary.preview_text'))}} -->
+                                        {{userPreviewText}}
+                                    </span>
+                                </div>
+                            <% }) %>
+                        </div>
+                    </div>
+                </div>
+            </lyte-modal-content>
+        </template>
+    </lyte-modal>
+</template>

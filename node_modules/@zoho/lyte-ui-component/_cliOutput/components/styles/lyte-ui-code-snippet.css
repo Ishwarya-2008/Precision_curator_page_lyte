@@ -1,0 +1,431 @@
+lyte-code-snippet {
+    display: block;
+    position: relative;
+    direction: ltr;
+}
+
+.lyteCSCopyButton {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+
+.lyteCSCopyButton .lyteDefaultBtn {
+    background: #EEF6FC;
+    border: 1px solid #0984E3;
+    border-radius: 5px;
+    color: #0984E3;
+    text-transform: capitalize;
+}
+
+.lyteCSContainer {
+    display: flex;
+    background: #F6FAFD;
+    border: 1px solid #DCEDF9;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 18px;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+.lyteCSLineNumberContainer {
+    padding: 15px;
+    user-select: none;
+    position: relative;
+    padding-right: 25px;
+}
+
+.lyteCSLineNumber {
+    display: block;
+    color: #496A83;
+    text-align: right;
+}
+
+.lyteCSCodeContainer {
+    padding: 15px;
+    white-space: pre;
+    flex-grow: 1;
+}
+
+.lyteTagNameCls {
+    color: #04F;
+}
+
+.lytePunctuationCls {
+    color: #04F;
+}
+
+.lyteContentCls {
+    color: #333;
+}
+
+.lyteAttributeEqualsCls {
+    color: #800080;
+}
+
+.lyteAttributeNameCls {
+    color: #800080;
+}
+
+.lyteAttributeValueCls {
+    color: #006203;
+}
+
+.lyteEntityCls {
+    color: #ff2f2f;
+}
+
+.lyteCSSComment,
+.lyteCommentCls {
+    color: #737373;
+}
+
+.lyteCSSSelector {
+    word-spacing: 5px;
+    color: #006203;
+}
+
+.lyteCSSRuleName {
+    color: #333;
+}
+
+.lyteCSSPunctuation {
+    color: #333;
+}
+
+.lyteCSSRuleName+.lyteCSSPunctuation {
+    margin-right: 3px;
+}
+
+.lyteCSSValueFunction,
+.lyteCSSRuleValue {
+    color: #B24A00;
+}
+
+.lyteCSSCombinator {
+    color: #ff00ff;
+}
+
+.lyteCSSAttributeName {
+    color: #800080;
+}
+
+.lyteCSSImportant,
+.lyteCSSAttributeValue {
+    color: #04F;
+}
+
+.lyteCSSColorValue {
+    color: orange;
+}
+
+.lyteJSKeyword {
+    color: #800080;
+}
+
+.lyteJSIndentifier {
+    color: #333;
+}
+
+.lyteJSOperator {
+    color: #800080;
+}
+
+.lyteJSPunctuator {
+    color: #1A1A1A;
+}
+
+.lyteJSNumber {
+    color: #B24A00;
+}
+
+.lyteJSStringLiteral {
+    color: #B24A00;
+}
+
+.lyteJSComment {
+    color: #5f5757;
+}
+
+.lyteJSRegex {
+    color: #00b483;
+}
+
+.lyteJSBoolean {
+    color: #6c58ff;
+}
+
+.lyteJSFunction {
+    color: #006203;
+}
+
+.lyteJSNull,
+.lyteJSUndefined {
+    color: #6c58ff;
+}
+
+.lyteCodeSnippetTransparentBg .lyteCSContainer {
+    background: transparent;
+}
+
+.lyteCodeSnippetNumberSectionBg .lyteCSLineNumberContainer {
+    background: #eef6fc;
+}
+
+.lyteCSCopyIcon {
+    display: flex;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    right: 8px;
+    top: 8px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.lyteCSCopyIcon:hover {
+    background: #dcedf9;
+}
+
+.lyteCSCopyIcon::after {
+    content: '';
+    background-image: url(../images/sprite_lyte.svg);
+    background-position: -263px -61px;
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.lyteCodeSnippetWrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.lyteCSCodeClassForWrapping {
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.lyteCSWhiteSpace {
+    height: 100%;
+}
+
+.lyteCSBlockCollapseBtn {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    line-height: 14px;
+    text-align: center;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 2px;
+    vertical-align: top;
+    user-select: none;
+    transition: background-color 0.2s ease;
+}
+
+.lyteCSBlockCollapseBtn:hover {
+    background-color: #e0e0e0;
+    border-color: #999;
+}
+
+.lyteCSBlockCollapseBtn:active {
+    background-color: #d0d0d0;
+}
+
+.lyteCSBlockCollapseBtnInGutter {
+    position: absolute;
+    right: -20px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+    z-index: 10;
+}
+.lyteCSBlockFolded {
+    display: inline-block;
+    padding: 0 4px;
+    line-height: 1;
+    font-size: 11px;
+
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 3px;
+    vertical-align: middle;
+}
+
+.lyteCSBlockFolded:hover {
+    background-color: #fff2b3;
+}
+
+.lyteCodeSnippetStickyLineNumber {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 51;
+
+    display: block;
+    height: 18px;
+
+    padding: 15px;
+    color: #858585;
+    text-align: right;
+    user-select: none;
+}
+
+.lyteCodeSnippetStickyLine {
+    display: flex;
+    align-items: top;
+    padding: 0 25px;
+    font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+    font-size: 14px;
+    line-height: 18px;
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+.lyteCodeSnippetStickyLine:last-child {
+    border-bottom: none;
+}
+
+.lyteCodeSnippetStickyLine:nth-child(1) {
+    background-color: rgba(240, 240, 240, 0.95);
+}
+
+.lyteCodeSnippetStickyLine:nth-child(2) {
+    background-color: rgba(245, 245, 245, 0.95);
+}
+
+.lyteCodeSnippetStickyLine:nth-child(3) {
+    background-color: rgba(250, 250, 250, 0.95);
+}
+.lyteStickyContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 52;
+    display: flex;
+    background: #F6FAFD;
+    border: 1px solid #DCEDF9;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 18px;
+    overflow: hidden;
+        box-sizing: border-box;
+}
+
+.lyteCodeSnippetStickyLineNumber.show .lyteCSLineNumber {
+    padding: 0;
+    display: block;
+    min-height: 18px;
+    line-height: 18px;
+    font-size: 14px;
+}
+
+.lyteCodeSnippetStickyContainer {
+    position: static;
+    z-index: auto;
+    display: block;
+    width: auto;
+    min-height: auto;
+    padding: 15px;
+    white-space: pre;
+    font-size: 14px;
+    line-height: 18px;
+    background: none;
+    border: none;
+    border-radius: 0;
+    flex-grow: 1;
+    min-width: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.lyteCodeSnippetStickyContainer,
+.lyteCodeSnippetStickyLineNumber {
+    visibility: hidden;
+}
+
+.lyteCodeSnippetStickyContainer.show,
+.lyteCodeSnippetStickyLineNumber.show {
+    visibility: visible;
+}
+
+.lyteCSHideLine {
+    display: none !important;
+}
+
+.lyteCSLineNumber {
+    cursor: pointer;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.lyteCSCommentIndicator {
+    display: block;
+	width: 10px;
+	height: 10px;
+    -webkit-mask-image: url(/assets/images/dropdown.png);
+    mask-image: url(/assets/images/dropdown.png);
+    -webkit-mask-size: 100%;
+    mask-size: 100%;
+    width: 18px;
+    height: 18px;
+    background-color: #555;
+    background-position: unset;
+    border-radius: unset;
+}
+
+.lyteLineContainer {
+    position: relative;
+}
+
+.lyteCSCodeContainer {
+    padding: 15px;
+    white-space: pre;
+}
+
+.lyteSnippetWrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.lyteCodeSnippetPopover.popoverWrapper.lytePopupZI.lytePopBottomToOrig .lytePopover.lytePopoverVisible {
+    border-radius: 10px;
+}
+
+.lyteCodeSnippetPopover.popoverWrapper.lytePopupZI.lytePopBottomToOrig .lytePopover.lytePopoverVisible lyte-popover-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px 20px 30px;
+}
+
+.lyteCodeSnippetPopover.popoverWrapper.lytePopupZI.lytePopBottomToOrig .lytePopover.lytePopoverVisible .lytePopoverClose {
+    background-position: -51px 2px;
+    width: 15px;
+    height: 15px;
+    right: 10px;
+    top: 55%;
+    transform: scale(1.5) translateY(-50%);
+}
+.lyteCSBlockFolded {
+	display: inline-block;
+	padding: 0 4px;
+	line-height: 1;
+	font-size: 11px;
+	background-color: #fff3cd;
+	border: 1px solid #ffeaa7;
+	border-radius: 3px;
+	vertical-align: middle;
+}
+
+.lyteCSBlockFolded:hover {
+	background-color: #fff2b3;
+}

@@ -1,0 +1,83 @@
+/* Default theme imported */
+@import "../themes/default/ui-elements/otpinput/otp-input.variables.less";
+
+/* Loading theme in configuration */
+@import "../config.less";
+@import (optional) "../themes/@{otpinput}/ui-elements/otpinput/otp-input.variables.less";
+
+/* rtl files loading */
+@import (multiple,optional) "../themes/default/global/@{direction}.less";
+@import (multiple,optional) "../themes/@{otpinput}/global/@{direction}.less";
+
+/* Loading final tweaks to your variables */
+@import (optional) "../overrides/ui-elements/otp-input.variables.less";
+
+lyte-otp-input {
+	.lyteOtpInputRootMixin();
+	display: inline-block;
+	font-family: @font-family;
+}
+
+.lyteOtpWrapper {
+	.lyteOtpWrapperMixin();
+	display: grid;
+	grid-auto-flow: column;
+	gap: @gap;
+}
+
+.lyteOtpCell {
+	.lyteOtpCellMixin();
+	width: @width;
+	height: @height;
+	text-align: center;
+	font-size: @font-size;
+	font-family: inherit;
+	border: 1px solid @border-color;
+	border-radius: @border-radius;
+	outline: none;
+	caret-color: transparent;
+	background: @bg;
+	color: @color;
+	box-sizing: border-box;
+	padding: 0;
+}
+
+.lyteOtpCell:hover {
+	.lyteOtpCellHoverMixin();
+	border-color: @border-color;
+}
+
+.lyteOtpCell:focus {
+	.lyteOtpCellFocusMixin();
+	border-color: @border-color;
+}
+
+.lyteOtpCell:disabled {
+	.lyteOtpCellDisabledMixin();
+	background: @bg;
+	cursor: not-allowed;
+}
+
+.lyteOtpCell:disabled:hover {
+	.lyteOtpCellDisabledHoverMixin();
+	border-color: @border-color;
+}
+
+lyte-otp-input.lyteOtpInvalid .lyteOtpCell {
+	.lyteOtpCellInvalidCellMixin();
+	border-color: @border-color;
+}
+
+lyte-otp-input.lyteOtpInvalid .lyteOtpCell:focus {
+	.lyteOtpCellInvalidCellFocusMixin();
+	box-shadow: 0 0 0 2px @shadow-color;
+}
+
+.lyteOtpSeparator {
+	.lyteOtpSeparatorMixin();
+	color: @separator-color;
+	font-size: @font-size;
+	user-select: none;
+	line-height: 1;
+	flex-shrink: 0;
+}

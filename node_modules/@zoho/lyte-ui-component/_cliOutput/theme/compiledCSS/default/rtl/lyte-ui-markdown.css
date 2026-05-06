@@ -1,0 +1,221 @@
+/* Default theme imported */
+/*	Icon Colors */
+/* Loading theme in configuration */
+/* Themes of components */
+/* Loading custom themes */
+/* import theme overrides */
+/* import custom css */
+/* Default theme imported */
+/* Loading theme in configuration */
+/* rtl files loading */
+/* Loading final tweaks to your variables */
+.lyteMarkdownOutput {
+  box-sizing: border-box;
+  font-family: 'LatoRegular', 'Open Sans', sans-serif;
+  color: #111;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.lyteMarkdownOutput h1,
+.lyteMarkdownOutput h2,
+.lyteMarkdownOutput h3,
+.lyteMarkdownOutput h4,
+.lyteMarkdownOutput h5,
+.lyteMarkdownOutput h6,
+.lyteMarkdownOutput p,
+.lyteMarkdownOutput ul,
+.lyteMarkdownOutput ol,
+.lyteMarkdownOutput li,
+.lyteMarkdownOutput table,
+.lyteMarkdownOutput thead,
+.lyteMarkdownOutput tbody,
+.lyteMarkdownOutput tr,
+.lyteMarkdownOutput th,
+.lyteMarkdownOutput td,
+.lyteMarkdownOutput blockquote,
+.lyteMarkdownOutput details,
+.lyteMarkdownOutput summary,
+.lyteMarkdownOutput code,
+.lyteMarkdownOutput pre,
+.lyteMarkdownOutput mark {
+  box-sizing: border-box;
+}
+/* Headings */
+.lyteMarkdownOutput h1,
+.lyteMarkdownOutput h2,
+.lyteMarkdownOutput h3,
+.lyteMarkdownOutput h4,
+.lyteMarkdownOutput h5,
+.lyteMarkdownOutput h6 {
+  margin: 18px 0 10px;
+  line-height: 1.25;
+  font-weight: 750;
+  color: #111;
+}
+.lyteMarkdownOutput h3 {
+  font-size: 18px;
+}
+.lyteMarkdownOutput h4 {
+  font-size: 16px;
+}
+.lyteMarkdownOutput h5 {
+  font-size: 14px;
+}
+.lyteMarkdownOutput hr {
+  border: 0;
+  border-top: 1px solid #e2e2e2;
+  margin: 18px 0;
+}
+/* Paragraphs & lists */
+.lyteMarkdownOutput p {
+  margin: 10px 0;
+}
+.lyteMarkdownOutput ul,
+.lyteMarkdownOutput ol {
+  margin: 10px 0 10px 22px;
+  padding: 0;
+}
+.lyteMarkdownOutput li {
+  margin: 6px 0;
+}
+/* Task list (generated checkboxes) */
+.lyteMarkdownOutput .lyteTaskListItem {
+  list-style: none;
+  margin: 8px 0;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.lyteMarkdownOutput .lyteTaskListItem > input[type="checkbox"] {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  border: 1px solid #d6d6d6;
+  background: #f3f3f3;
+  appearance: none;
+  -webkit-appearance: none;
+  outline: none;
+}
+.lyteMarkdownOutput .lyteTaskListItem > input[type="checkbox"]:checked {
+  background: #49a251;
+  border-color: #49a251;
+}
+.lyteMarkdownOutput .lyteTaskListItem > input[type="checkbox"]:checked::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 4px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg);
+  margin: 4px 0 0 4px;
+}
+/* Inline emphasis helpers */
+.lyteMarkdownOutput code {
+  background: #f3f3f3;
+  color: #111;
+  padding: 2px 6px;
+  border-radius: 8px;
+  border: 1px solid #e2e2e2;
+  font-size: 0.95em;
+}
+.lyteMarkdownOutput pre {
+  background: #222;
+  color: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  overflow-x: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.lyteMarkdownOutput pre code {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+.lyteMarkdownOutput mark {
+  background: #fff5b0;
+  color: #333;
+  padding: 1px 6px;
+  border-radius: 20px;
+  border: 1px solid rgba(234, 141, 66, 0.35);
+}
+/* Blockquote */
+.lyteMarkdownOutput blockquote {
+  margin: 12px 0;
+  padding: 14px 14px 14px 16px;
+  border-left: 4px solid #5ba1e5;
+  background: #e6f3fd;
+  border-radius: 10px;
+}
+.lyteMarkdownOutput blockquote p {
+  margin: 8px 0;
+}
+/* Tables */
+.lyteMarkdownOutput table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 10px 0;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.lyteMarkdownOutput thead th {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+  background: #f7f7f7;
+  border-bottom: 1px solid #e2e2e2;
+}
+.lyteMarkdownOutput tbody td {
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #111;
+  border-bottom: 1px solid #f1f1f1;
+  vertical-align: top;
+}
+.lyteMarkdownOutput tbody tr:last-child td {
+  border-bottom: 0;
+}
+.lyteMarkdownOutput tbody tr:nth-child(even) td {
+  background: #f7f7f7;
+}
+/* Links */
+.lyteMarkdownOutput a {
+  color: #2c7bd0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.lyteMarkdownOutput a:hover {
+  filter: brightness(0.92);
+}
+/* Details / collapsible */
+.lyteMarkdownOutput details {
+  margin: 8px 0;
+}
+.lyteMarkdownOutput details > summary {
+  cursor: pointer;
+  user-select: none;
+  padding: 10px 12px;
+  background: #f5f5f5;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  font-weight: 700;
+  color: #111;
+}
+.lyteMarkdownOutput details > summary::marker {
+  color: #555;
+}
+.lyteMarkdownOutput details[open] > summary {
+  border-color: #7fceef;
+  background: #e6f3fd;
+}
+.lyteMarkdownOutput details > ul {
+  margin-top: 10px;
+  margin-bottom: 0;
+}

@@ -1,0 +1,144 @@
+/* Default theme imported */
+/*	Icon Colors */
+/* Loading theme in configuration */
+/* Themes of components */
+/* Loading custom themes */
+/* import theme overrides */
+/* import custom css */
+/**
+ * @component lyte-otp-input
+ */
+:root,
+:host {
+  /**
+	 * @variable --lyte-otp-gap
+	 * @selector .lyteOtpWrapper
+	 * @description Gap between OTP cells
+	 * @defaultValue 8px
+	 * @allowedSuffixes px
+	 * @inputType dimension
+	 * @name Gap
+	 */
+  --lyte-otp-gap: 8px;
+  /**
+	 * @variable --lyte-otp-cell-width
+	 * @selector .lyteOtpCell
+	 * @description Width of each OTP cell
+	 * @defaultValue 40px
+	 * @allowedSuffixes px
+	 * @inputType dimension
+	 * @name Cell Width
+	 */
+  --lyte-otp-cell-width: 40px;
+  /**
+	 * @variable --lyte-otp-cell-height
+	 * @selector .lyteOtpCell
+	 * @description Height of each OTP cell
+	 * @defaultValue 48px
+	 * @allowedSuffixes px
+	 * @inputType dimension
+	 * @name Cell Height
+	 */
+  --lyte-otp-cell-height: 48px;
+  /**
+	 * @variable --lyte-otp-cell-font-size
+	 * @selector .lyteOtpCell, .lyteOtpSeparator
+	 * @description Font size for OTP cells and separator
+	 * @defaultValue 20px
+	 * @allowedSuffixes px
+	 * @inputType dimension
+	 * @name Font Size
+	 */
+  --lyte-otp-cell-font-size: 20px;
+  /**
+	 * @variable --lyte-otp-border-color
+	 * @selector .lyteOtpCell
+	 * @description Border color of OTP cells
+	 * @defaultValue #ccc
+	 * @inputType color
+	 * @name Border Color
+	 */
+  --lyte-otp-border-color: #d6d6d6;
+  /**
+	 * @variable --lyte-otp-border-radius
+	 * @selector .lyteOtpCell
+	 * @description Border radius of OTP cells
+	 * @defaultValue 6px
+	 * @allowedSuffixes px
+	 * @inputType dimension
+	 * @name Border Radius
+	 */
+  --lyte-otp-border-radius: 6px;
+  /**
+	 * @variable --lyte-otp-cell-bg
+	 * @selector .lyteOtpCell
+	 * @description Background color of OTP cells
+	 * @defaultValue #fff
+	 * @inputType color
+	 * @name Cell Background
+	 */
+  --lyte-otp-cell-bg: var(--lyte-theme-body-bg);
+  /**
+	 * @variable --lyte-otp-text-color
+	 * @selector .lyteOtpCell
+	 * @description Text color in OTP cells
+	 * @defaultValue #333
+	 * @inputType color
+	 * @name Text Color
+	 */
+  --lyte-otp-text-color: var(--lyte-common-text-color2);
+  /**
+	 * @variable --lyte-otp-border-hover-color
+	 * @selector .lyteOtpCell:hover
+	 * @description Border color of OTP cell when hovered
+	 * @defaultValue #c1c1c1
+	 * @inputType color
+	 * @name Hover Border Color
+	 */
+  --lyte-otp-border-hover-color: #c1c1c1;
+  /**
+	 * @variable --lyte-otp-focus-border-color
+	 * @selector .lyteOtpCell:focus
+	 * @description Border color of OTP cell when focused
+	 * @defaultValue #1a73e8
+	 * @inputType color
+	 * @name Focus Border Color
+	 */
+  --lyte-otp-focus-border-color: #7fceef;
+  /**
+	 * @variable --lyte-otp-disabled-bg
+	 * @selector .lyteOtpCell:disabled
+	 * @description Background color of disabled OTP cells
+	 * @defaultValue #f5f5f5
+	 * @inputType color
+	 * @name Disabled Background
+	 */
+  --lyte-otp-disabled-bg: #f3f3f3;
+  /**
+	 * @variable --lyte-otp-invalid-border-color
+	 * @selector lyte-otp-input.lyteOtpInvalid .lyteOtpCell
+	 * @description Border color when OTP is invalid
+	 * @defaultValue #d93025
+	 * @inputType color
+	 * @name Invalid Border Color
+	 */
+  --lyte-otp-invalid-border-color: #d93025;
+  /**
+	 * @variable --lyte-otp-invalid-shadow-color
+	 * @selector lyte-otp-input.lyteOtpInvalid .lyteOtpCell:focus
+	 * @description Box shadow color when OTP is invalid and focused
+	 * @defaultValue rgba(217, 48, 37, 0.2)
+	 * @inputType color
+	 * @name Invalid Shadow Color
+	 */
+  --lyte-otp-invalid-shadow-color: rgba(217, 48, 37, 0.2);
+  /**
+	 * @variable --lyte-otp-separator-color
+	 * @selector .lyteOtpSeparator
+	 * @description Color of the separator between OTP cells
+	 * @defaultValue #666
+	 * @inputType color
+	 * @name Separator Color
+	 */
+  --lyte-otp-separator-color: #666;
+}
