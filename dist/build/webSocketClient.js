@@ -1,6 +1,6 @@
 var socket;
 function start() {	
-	socket = new WebSocket('ws://localhost:45429');
+	socket = new WebSocket('ws://localhost:44053');
 	socket.onopen = function() {
 		console.log("Connection is established");
 		socket.send("connected");
