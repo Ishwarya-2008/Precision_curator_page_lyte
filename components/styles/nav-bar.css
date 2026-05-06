@@ -109,6 +109,10 @@ lyte-nav lyte-nav-item{
     outline: none;
 }
 
+lyte-nav-item.lyteNavActive{
+    background: transparent;
+}
+
 .lyteInput.lyteInputFocus .lyteField {
     border-bottom: none;
 }
