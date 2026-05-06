@@ -1,0 +1,61 @@
+/* Default theme imported */
+/*	Icon Colors */
+/* Loading theme in configuration */
+/* Themes of components */
+/* Loading custom themes */
+/* import theme overrides */
+/* import custom css */
+/* Default theme imported */
+/* Loading theme in configuration */
+/* rtl files loading */
+/* Loading final tweaks to your variables */
+lyte-otp-input {
+  display: inline-block;
+  font-family: 'LatoRegular', 'Open Sans', sans-serif;
+}
+.lyteOtpWrapper {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 8px;
+}
+.lyteOtpCell {
+  width: 40px;
+  height: 48px;
+  text-align: center;
+  font-size: 20px;
+  font-family: inherit;
+  border: 1px solid #d6d6d6;
+  border-radius: 2px;
+  outline: none;
+  caret-color: transparent;
+  background: #fff;
+  color: #222;
+  box-sizing: border-box;
+  padding: 0;
+}
+.lyteOtpCell:hover {
+  border-color: #c1c1c1;
+}
+.lyteOtpCell:focus {
+  border-color: #7fceef;
+}
+.lyteOtpCell:disabled {
+  background: #f3f3f3;
+  cursor: not-allowed;
+}
+.lyteOtpCell:disabled:hover {
+  border-color: #d6d6d6;
+}
+lyte-otp-input.lyteOtpInvalid .lyteOtpCell {
+  border-color: #d93025;
+}
+lyte-otp-input.lyteOtpInvalid .lyteOtpCell:focus {
+  box-shadow: 0 0 0 2px rgba(217, 48, 37, 0.2);
+}
+.lyteOtpSeparator {
+  color: #666;
+  font-size: 20px;
+  user-select: none;
+  line-height: 1;
+  flex-shrink: 0;
+}

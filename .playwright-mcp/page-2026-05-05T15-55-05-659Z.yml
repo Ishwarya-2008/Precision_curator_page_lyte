@@ -1,0 +1,16 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e6]: Precision Curator
+    - generic [ref=e8]:
+      - link "Dashboard" [ref=e10] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - link "Contacts" [ref=e12] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - link "Pipeline" [ref=e14] [cursor=pointer]:
+        - /url: javascript:void(0)
+      - link "Analytics" [ref=e16] [cursor=pointer]:
+        - /url: javascript:void(0)
+  - generic [ref=e17]:
+    - generic [ref=e18]: 
+    - generic [ref=e19]: 
+    - img "Profile" [ref=e20]

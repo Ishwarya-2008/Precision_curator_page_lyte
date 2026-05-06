@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=11;IE12;IE=edge" />
+	<title>Precision Curator</title>
+	<link rel="shortcut icon" href="data:image/x-icon;," type="image/x-icon">
+	<script src="/node_modules/@zoho/lyte/custom-elements-es5-adapter.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+	<script src="/node_modules/@zoho/lyte/polyfill-bundle.js"></script>
+	<script src="/node_modules/@zoho/lyte/lyte-es5.min.js"></script>
+	<script type="text/javascript" src="/node_modules/@zoho/lyte-dom/lyte-dom.js"></script>
+	<script type="text/javascript" src="/node_modules/@zoho/lyte-dom/lyte-dom-migrate.js"></script>
+	<script type="text/javascript" src="/lyte-polyfills.js"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/I18n/en_US.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/helpers/helpers.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/utils.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/plugins/lyte-moment.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/plugins/lyte-search.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-search.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-tooltip.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-input.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-button.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-number.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-checkbox.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-checkbox-group.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-radiobutton.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-radiobutton-group.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-calendar.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-dropdown.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-popover.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-nav.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-datetime-input.js"></script>
+	<script type="text/javascript" src="/addons/@zoho/lyte-ui-component/dist/components/lyte-time-picker.js"></script>
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-input.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-button.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-dropdown.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-popover.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-tooltip.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-nav.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-number.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-checkbox.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-checkbox-group.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-radiobutton.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-radiobutton-group.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-calendar.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-datetime-input.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-time-picker.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-search.css" />
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-input.css"> </link>
+	<link rel="stylesheet" href="/addons/@zoho/lyte-ui-component/dist/theme/compiledCSS/default/ltr/lyte-ui-search.css"> </link>	
+	<script src="/app.js"></script>
+</head>
+
+<body>
+	<div id='outlet'></div>
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+.lyteMarkdownOutputMixin() {
+	@box-sizing: border-box;
+	@font-family: @lyteMarkdownFontFamily;
+	@color: @lyteMarkdownTextColor;
+	@line-height: @lyteMarkdownRootLineHeight;
+}
+
+.lyteMarkdownOutputStructuralMixin() {
+	@box-sizing: border-box;
+}
+
+.lyteMarkdownOutputHeadingsMixin() {
+	@margin: 18px 0 10px;
+	@line-height: 1.25;
+	@font-weight: 750;
+	@color: @lyteMarkdownHeadingTextColor;
+}
+
+.lyteMarkdownOutputH3Mixin() {
+	@font-size: 18px;
+}
+
+.lyteMarkdownOutputH4Mixin() {
+	@font-size: 16px;
+}
+
+.lyteMarkdownOutputH5Mixin() {
+	@font-size: 14px;
+}
+
+.lyteMarkdownOutputHrMixin() {
+	@border: 0;
+	@border-top: 1px solid @lyteMarkdownBorderColor;
+	@margin: 18px 0;
+}
+
+.lyteMarkdownOutputPMixin() {
+	@margin: 10px 0;
+}
+
+.lyteMarkdownOutputUlOlMixin() {
+	@margin: 10px 0 10px 22px;
+	@padding: 0;
+}
+
+.lyteMarkdownOutputLiMixin() {
+	@margin: 6px 0;
+}
+
+.lyteMarkdownOutputTaskListItemMixin() {
+	@list-style: none;
+	@margin: 8px 0;
+	@display: flex;
+	@gap: 10px;
+	@align-items: flex-start;
+}
+
+.lyteMarkdownOutputTaskListItemInputCheckboxMixin() {
+	@margin-top: 3px;
+	@width: 18px;
+	@height: 18px;
+	@border-radius: 4px;
+	@border: 1px solid @lyteMarkdownTaskCheckboxBorderColor;
+	@background: @lyteMarkdownTaskCheckboxBackground;
+}
+
+.lyteMarkdownOutputTaskListItemInputCheckboxCheckedMixin() {
+	@background: @lyteMarkdownTaskCheckboxCheckedColor;
+	@border-color: @lyteMarkdownTaskCheckboxCheckedColor;
+}
+
+.lyteMarkdownOutputTaskListItemInputCheckboxCheckedAfterMixin() {
+	@content: "";
+	@display: block;
+	@width: 8px;
+	@height: 4px;
+	@border-left: 2px solid @lyteMarkdownTaskCheckboxCheckMarkColor;
+	@border-bottom: 2px solid @lyteMarkdownTaskCheckboxCheckMarkColor;
+	@transform: rotate(-45deg);
+	@margin: 4px 0 0 4px;
+}
+
+.lyteMarkdownOutputCodeMixin() {
+	@background: @lyteMarkdownCodeBackground;
+	@color: @lyteMarkdownCodeTextColor;
+	@padding: 2px 6px;
+	@border-radius: @lyteMarkdownCodeBorderRadius;
+	@border: 1px solid @lyteMarkdownBorderColor;
+	@font-size: @lyteMarkdownCodeFontSize;
+}
+
+.lyteMarkdownOutputPreMixin() {
+	@background: @lyteMarkdownPreBackground;
+	@color: @lyteMarkdownPreTextColor;
+	@padding: @lyteMarkdownPrePadding;
+	@border-radius: @lyteMarkdownPreBorderRadius;
+	@overflow-x: auto;
+	@border: @lyteMarkdownPreBorder;
+}
+
+.lyteMarkdownOutputPreCodeMixin() {
+	@border: 0;
+	@background: transparent;
+	@padding: 0;
+	@color: inherit;
+}
+
+.lyteMarkdownOutputMarkMixin() {
+	@background: @lyteMarkdownMarkBackground;
+	@color: @lyteMarkdownMarkTextColor;
+	@padding: 1px 6px;
+	@border-radius: @lyteMarkdownMarkBorderRadius;
+	@border: @lyteMarkdownMarkBorder;
+}
+
+.lyteMarkdownOutputBlockquoteMixin() {
+	@margin: 12px 0;
+	@padding: 14px 14px 14px 16px;
+	@border-left: 4px solid @lyteMarkdownBlockquoteBorderLeftColor;
+	@background: @lyteMarkdownBlockquoteBackground;
+	@border-radius: @lyteMarkdownBlockquoteBorderRadius;
+}
+
+.lyteMarkdownOutputBlockquotePMixin() {
+	@margin: 8px 0;
+}
+
+.lyteMarkdownOutputTableMixin() {
+	@width: 100%;
+	@border-collapse: separate;
+	@border-spacing: 0;
+	@margin: 10px 0;
+	@background: @lyteMarkdownTableBackground;
+	@border: 1px solid @lyteMarkdownBorderColor;
+	@border-radius: @lyteMarkdownTableBorderRadius;
+	@overflow: hidden;
+}
+
+.lyteMarkdownOutputTheadThMixin() {
+	@text-align: left;
+	@padding: 10px 12px;
+	@font-size: 13px;
+	@font-weight: 700;
+	@color: @lyteMarkdownTableHeaderTextColor;
+	@background: @lyteMarkdownTableHeaderBackground;
+	@border-bottom: 1px solid @lyteMarkdownBorderColor;
+}
+
+.lyteMarkdownOutputTbodyTdMixin() {
+	@padding: 10px 12px;
+	@font-size: 13px;
+	@color: @lyteMarkdownTableCellTextColor;
+	@border-bottom: 1px solid @lyteMarkdownTableCellBorderColor;
+	@vertical-align: top;
+}
+
+.lyteMarkdownOutputTbodyTrLastChildTdMixin() {
+	@border-bottom: 0;
+}
+
+.lyteMarkdownOutputTbodyTrNthChildEvenTdMixin() {
+	@background: @lyteMarkdownTableStripeBackground;
+}
+
+.lyteMarkdownOutputAMixin() {
+	@color: @lyteMarkdownLinkColor;
+	@text-decoration: underline;
+	@text-underline-offset: 2px;
+}
+
+.lyteMarkdownOutputAHoverMixin() {
+	@filter: @lyteMarkdownLinkHoverFilter;
+}
+
+.lyteMarkdownOutputDetailsMixin() {
+	@margin: 8px 0;
+}
+
+.lyteMarkdownOutputDetailsSummaryMixin() {
+	@cursor: pointer;
+	@user-select: none;
+	@padding: 10px 12px;
+	@background: @lyteMarkdownDetailsSummaryBackground;
+	@border: 1px solid @lyteMarkdownBorderColor;
+	@border-radius: @lyteMarkdownDetailsSummaryBorderRadius;
+	@font-weight: 700;
+	@color: @lyteMarkdownDetailsSummaryHeadingColor;
+}
+
+.lyteMarkdownOutputDetailsSummaryMarkerMixin() {
+	@color: @lyteMarkdownDetailsSummaryMarkerColor;
+}
+
+.lyteMarkdownOutputDetailsOpenSummaryMixin() {
+	@border-color: @lyteMarkdownDetailsOpenBorderColor;
+	@background: @lyteMarkdownDetailsOpenBackground;
+}
+
+.lyteMarkdownOutputDetailsUlMixin() {
+	@margin-top: 10px;
+	@margin-bottom: 0;
+}

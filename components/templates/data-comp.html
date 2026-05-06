@@ -1,0 +1,149 @@
+<template tag-name="data-comp">
+    <div class="left-comp">
+        <div class="logo">
+            <div class="logo-img">
+                <img src="/components/images/logo.jpg" alt="Logo Image" class="logo-pic">
+            </div>
+            <div class="logo-name">
+                <h1 class="name">Alexandra Vane</h1>
+                <div class="details">
+                    <p class="position">Chief Strategy Officer at Neotech Global</p>
+                    <lyte-button class="edit-btn">HIGH VALUE</lyte-button>
+                </div>
+            </div>
+        </div>
+        <div class="contact">
+            <lyte-button class="email-btn" id="emailBtn">
+                <i class="fa-regular fa-envelope"></i><span>Email</span>
+            </lyte-button>
+            <lyte-button class="note-btn" id="new-note-btn" onclick="{{action('openNotePopup')}}">
+                <i class="fa-solid fa-plus"></i>
+                <span>New Note</span>
+            </lyte-button>
+        </div>
+    </div>
+    <div class="right-comp">
+        <div class="left-content">
+            <div class="metadata">
+                <p> CONTACT METADATA</p>
+                <template is="for" items="{{metaData}}" item="Data">
+                    <div>
+                        <p class="label">{{Data.label}}</p>
+                        <p class="value">{{Data.value}}</p>
+                    </div>
+                </template>
+                <div>
+                    <p class="label">Relationship Manager</p>
+                    <div class="rm-img">
+                        <img src="/components/images/manager.jpg" alt="Relationship Manager" class="rm-pic">
+                        <p class="value">Marcus Chen</p>
+                    </div>
+                </div>
+            </div>
+            <div class="social">
+                <p>SOCIAL PRESENCE</p>
+                <div class="icons">
+                    <div><i class="fa-solid fa-link"></i></div>
+                    <div><i class="fa-solid fa-earth-asia"></i></div>
+                    <div><i class="fa-solid fa-briefcase"></i></div>
+                </div>
+            </div>
+        </div>
+        <div class="right-content">
+            <div class="right-top">
+                <div class="right-top-top">
+                    <div class="deals">Associated Deals</div>
+                    <div class="nextPage"><link-to lt-prop-route="main.pipeline">View All Pipeline</link-to></div>
+                </div>
+                <div class="right-top-bottom">
+                    <div class="cloud">
+                        <div class="cloud-item">
+                            <div class="nego">
+                                <p>NEGOTIATION</p>
+                            </div>
+                            <div class="money">
+                                <p>$1.2M</p>
+                            </div>
+                        </div>
+                        <div class="cloud-item1">
+                            <p class="scale">Cloud Infrastructure Scale-up</p>
+                            <p class="date">Expected Close: Oct 24, 2024</p>
+                        </div>
+                    </div>
+                    <div class="global">
+                        <div class="global-item">
+                            <div class="discover">DISCOVERY</div>
+                            <div class="money">$450k</div>
+                        </div>
+                        <div class="global-item1">
+                            <p class="scale">Global Security Audit Phase II </p>
+                            <p class="date">Expected Close: Dec 12, 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="right-bottom">
+                <div class="timeline-header">
+                    <h2 class="timeline-title">Communication Timeline</h2>
+                    <lyte-button class="sort-btn" onclick="{{action('sortTimeline')}}" title="Sort by Date">
+                        <i class="{{sortIcon}}"></i>
+                    </lyte-button>
+                </div>
+                <div class="timeline-list" id="timelineList">
+                    <template is="for" items="{{entries}}" item="entry" index="idx">
+                        <div class="timeline-entry" data-date="{{entry.dataDate}}">
+                            <div class="entry-icon {{entry.iconClass}}">
+                                <i class="{{entry.icon}}"></i>
+                            </div>
+                            <div class="entry-content">
+                                <div class="entry-top">
+                                    <h3 class="entry-title">{{entry.title}}</h3>
+                                    <span class="entry-date">{{entry.date}}</span>
+                                </div>
+                                <template is="if" value="{{entry.quote}}">
+                                    <template case="true">
+                                        <p class="entry-desc entry-quote">{{entry.desc}}</p>
+                                    </template>
+                                    <template case="false">
+                                        <p class="entry-desc">{{entry.desc}}</p>
+                                    </template>
+                                </template>
+                                <template is="if" value="{{entry.tags.length}}">
+                                    <template case="true">
+                                        <div class="entry-tags">
+                                            <template is="for" items="{{entry.tags}}" item="tag" index="tidx">
+                                                <span class="tag">{{tag}}</span>
+                                            </template>
+                                        </div>
+                                    </template>
+                                </template>
+                                <template is="if" value="{{entry.people}}">
+                                    <template case="true">
+                                        <div class="entry-people">
+                                            <div class="people-avatars">
+                                                <img src="/components/images/profile.jpg" alt="Person" class="avatar">
+                                                <img src="/components/images/manager.jpg" alt="Person" class="avatar avatar-overlap">
+                                            </div>
+                                            <span class="people-names">{{entry.people.names}}</span>
+                                        </div>
+                                    </template>
+                                </template>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+                <template is="if" value="{{isLoading}}">
+                    <template case="true">
+                        <lyte-button class="load-more-btn" disabled>
+                            <span class="loader"></span> Loading...
+                        </lyte-button>
+                    </template>
+                    <template case="false">
+                        <lyte-button class="load-more-btn" onclick="{{action('loadMore')}}">Load Older Activities</lyte-button>
+                    </template>
+                </template>
+            </div>
+        </div>
+    </div>
+    <popup-overlay></popup-overlay>
+</template>

@@ -1,0 +1,48 @@
+Timing to complete init function0.136 s
+/* START CLI DETAILS */ 
+{"cliVersion":"3.6.22","outputPath":"dist","mode":"development","cliLocation":"/home/ish-zstk410/.npm-global/lib/node_modules/@zoho/lyte-cli"}
+/* END CLI DETAILS */
+Building time of copyAppDir : 0.192 s
+[Copy] routes => dist/routes
+
+Building time of routes : 0.001 s
+Building components ....
+Full component compilation triggered
+Total no of files in the components going to compile :6
+Searching for syntax errors.....
+Finding the unclosed tags compilation over
+[Time] => find unclosedTags => 0.02 s
+Running compilerule ...
+[Time] => Convert Lyte syntax => 0 s
+Creating new browser instance 
+New browser instance launched
+browser Endpoint ws://127.0.0.1:40259/devtools/browser/3aae60de-d9d8-4e3a-98ff-e29d004e006f
+Browser launched
+page opened
+Post method request get caught with url/post
+Time taken for end call back be 0.486 s
+Callback function called 0.001 spopup-overlay,nav-bar,pipeline-page,data-comp,pipeline-content,dashboard-page
+Time to end the dynamic nodes0.489 s
+Generating dist components...
+
+Time to end processing template0.021 s
+Building time of components : 0.539 s
+Building models ..............
+
+Building time of models : 0.002 s
+Building helpers .....
+[Copy] components/helpers => dist/components/helpers
+
+Building time of helpers : 0 s
+Building time of mixins : 0.001 s
+Building time of services : 0.001 s
+build file exists on addons building
+Cache output exists for /home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator/node_modules/@zoho/lyte-ui-component
+Building time of addons : 0.285 s
+Consolidated file created in the dist/app.js
+
+Time for consolidation and minify 0.004 s
+LiveServer running in 45429
+Minified Count : 0
+Total Building Time : 1.033 s
+Building completed

@@ -1,0 +1,99 @@
+<template tag-name="pipeline-content">
+    <div class="pipeline">
+        <div class="sales">
+            <h3>Sales Pipeline</h3>
+            <div class="activity">
+                <p>Managing 24 active deals valued at $1.2M</p>
+                <div class="btns">
+                    <lyte-button class="sort-button" id="sort-btn" onclick="{{action('sortByValue')}}" title="Sort by Value">
+                        <div class="icons">
+                            <i class="{{sortIcon}}"></i>
+                        </div>
+                        <p>Sort By Value</p>
+                    </lyte-button>
+                </div>
+            </div>
+        </div>
+        <div class="deals1">
+            <template is="for" items="{{stages}}" item="stage" index="sIdx">
+                <div class="{{stage.colClass}}">
+                    <div class="col-title">
+                        <div class="{{stage.dotClass}}"><i class="fa-solid fa-circle"></i> {{stage.label}}</div>
+                        <div class="num">{{stage.count}}</div>
+                    </div>
+                    <div class="content">
+                        <template is="if" value="{{stage.count}}">
+                            <template case="false">
+                                <p class="no-results">No results found</p>
+                            </template>
+                        </template>
+                        <template is="for" items="{{stage.deals}}" item="item" index="dIdx">
+                            <div class="{{item.cardClass}}">
+                                <template is="if" value="{{item.highValue}}">
+                                    <template case="true">
+                                        <div class="high">HIGH VALUE</div>
+                                    </template>
+                                </template>
+                                <template is="if" value="{{item.isWon}}">
+                                    <template case="true">
+                                        <div class="win-btn"><i class="fa-regular fa-circle-check"></i> WON</div>
+                                    </template>
+                                </template>
+                                <template is="if" value="{{item.isLost}}">
+                                    <template case="true">
+                                        <div class="lose-btn"><i class="fa-regular fa-circle-xmark"></i> LOST</div>
+                                    </template>
+                                </template>
+                                <template is="if" value="{{item.showCompany}}">
+                                    <template case="true">
+                                        <div class="core-btn">{{item.company}}</div>
+                                    </template>
+                                </template>
+                                <p class="cloud1">{{item.project}}</p>
+                                <div class="value">
+                                    <div class="value-label">
+                                        <p>{{item.valueLabel}}</p>
+                                        <p class="amount">{{item.value}}</p>
+                                    </div>
+                                    <template is="if" value="{{item.img}}">
+                                        <template case="true">
+                                            <img src="{{item.img}}" alt="person-img" class="per2">
+                                        </template>
+                                    </template>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
+    <div class="bottom-content">
+        <div class="health">
+            <div class="forecast">
+                <p>WEIGHTED FORECAST</p>
+                <span>$842,500</span>
+                <div class="outer">
+                    <div class="inner"></div>
+                </div>
+            </div>
+            <div class="probablity">
+                <p>WIN PROBABILITY</p>
+                <span>64%</span>
+                <p class="revenue"><i class="fa-solid fa-arrow-trend-up"></i> +5% from last month</p>
+            </div>
+            <div class="avg">
+                <p>AVG. DEAL CYCLE</p>
+                <span>42 DAYS</span>
+                <p>Target: 35 Days</p>
+            </div>
+            <div class="optional">
+                <div class="text">
+                    <p>PIPELINE HEALTH</p>
+                    <h2>Optimal</h2>
+                </div>
+                <div class="text-logo"><i class="fa-solid fa-shield-heart"></i></div>
+            </div>
+        </div>
+    </div>
+</template>

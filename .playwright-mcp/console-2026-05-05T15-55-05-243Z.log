@@ -1,0 +1,15 @@
+[      61ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     159ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     262ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     303ms] [WARNING] Lyte-Dom-Migrate has been enabled. Some of the removed functions are now being supported through migrate plugin. @ http://localhost:3000/node_modules/@zoho/lyte-dom/lyte-dom-migrate.js:6
+[     396ms] [LOG] isPipeline false @ http://localhost:3000/app.js:35
+[     479ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     517ms] [WARNING] Lyte-Dom-Migrate has been enabled. Some of the removed functions are now being supported through migrate plugin. @ http://localhost:3000/node_modules/@zoho/lyte-dom/lyte-dom-migrate.js:6
+[     617ms] [LOG] isPipeline false @ http://localhost:3000/app.js:35
+[     656ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     759ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[     799ms] [WARNING] Lyte-Dom-Migrate has been enabled. Some of the removed functions are now being supported through migrate plugin. @ http://localhost:3000/node_modules/@zoho/lyte-dom/lyte-dom-migrate.js:6
+[     887ms] [LOG] isPipeline false @ http://localhost:3000/app.js:35
+[     977ms] [LOG] Connection is established @ http://localhost:3000/build/webSocketClient.js:4
+[    1018ms] [WARNING] Lyte-Dom-Migrate has been enabled. Some of the removed functions are now being supported through migrate plugin. @ http://localhost:3000/node_modules/@zoho/lyte-dom/lyte-dom-migrate.js:6
+[    1122ms] [LOG] isPipeline false @ http://localhost:3000/app.js:35

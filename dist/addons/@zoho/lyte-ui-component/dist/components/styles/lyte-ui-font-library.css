@@ -1,0 +1,483 @@
+.lyteFontLibraryTabIcon.lyteFontLibraryGridIcon::after {
+    display: none;
+}
+
+.lyteFontLibraryTabIcon.lyteFontLibraryListIcon {
+    display: block;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -44px -11px;
+    width: 16px;
+    height: 15px;
+}
+
+.lyteFontLibraryTabIcon.lyteFontLibraryGridIcon {
+    display: block;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -18px -11px;
+    width: 16px;
+    height: 15px;
+}
+
+.lyteFontLibraryListView {
+    overflow: hidden;
+}
+
+.lyteFontLibraryListIcon::before, .lyteFontLibraryListIcon::after,
+.lyteFontLibraryGridIcon::before, .lyteFontLibraryGridIcon::after {
+    content: none;
+}
+
+.lyteFontLibraryDropHeader .lyteFontLibraryViewToggle {
+    display: flex;
+    gap: 0px;
+}
+
+.lyteFontLibraryDropHeader {
+    border-bottom: 1px solid #ededed;
+    z-index: 2;
+    padding: 10px;
+    gap: 10px;
+}
+
+.lyteFontLibraryDropHeader .lyteInputBox.lyteInputFocus .lyteField {
+    border: 0;
+}
+
+.lyteFontLibraryDropHeader .lyteInputBox .lyteField {
+    border: 0;
+}
+
+.lyteFontLibraryDropHeader .lyteInputBox .lyteField:hover {
+    border: 0;
+}
+
+.lyteFocusedFont {
+    background-color: #f5f5f5;
+}
+
+.lyteFontLibraryViewButton {
+    border: 1px solid #ccc;
+    border-radius: 0 2px 2px 0;
+    background: #f5f5f5;
+}
+
+.lyteFontLibraryViewButton:first-child {
+    border-radius: 2px 0 0 2px;
+    transform: translateX(1px);
+}
+
+.lyteFontLibraryViewButton.is-active {
+    z-index: 2;
+    border: 1px solid #4190f2;
+    background: #d7e9ff;
+    box-shadow: none;
+}
+
+.lyteFontLibraryViewButton:hover {
+    border: 1px solid #4190f2;
+}
+
+.lyteFontLibraryViewButton:active {
+    border: 1px solid #4190f2;
+    background: #d7e9ff;
+}
+
+.lyteFontLibraryViewButton:focus {
+    border: 1px solid #4190f2;
+    background: #d7e9ff;
+}
+
+.lyteInputBoxSearch>input:nth-child(1) {
+    background: #f1f3f5;
+    border-radius: 4px;
+}
+
+.lyteFontLibraryCardGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.lyteFontLibraryDropdownBox.lyteDropdownDown {
+    width: 400px;
+    z-index: 1055;
+}
+
+.lyteFontLibraryMyFontsFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 5px;
+}
+
+.lyteFontLibraryDropdownBody{
+    height: 250px;
+}
+
+
+.lyteFontLibraryDropdownBody .lyteDropdownSelection {
+    background: #d7e9ff;
+}
+
+.lyteFontLibraryCard.lyteMenuSelected {
+    border: 1px solid #4190f2;
+    &:hover .lyteFontLibraryCardChevron {
+        rotate: 180deg;
+        transition: rotate 0.25s ease;
+    }
+}
+
+.lyteFontLibraryCardChevron {
+    transition: rotate 0.25s ease;
+}
+
+.lyteFontLibraryCard:hover {
+    border: 1px solid #4190f2;
+}
+
+.lyteFontLibraryDropdownBody.lyteDropdownFFScroll lyte-drop-group lyte-drop-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+}
+
+.lyteFontLibraryDropdownBody.lyteDropdownFFScroll lyte-drop-group lyte-drop-item .lyteFontLibraryVariantChevron {
+    display: inline-block;
+}
+
+.lyteFontLibraryCardTitle {
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.lyteFontLibraryCardPreview {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.lyteFontLibraryVariantsSubMenuBody .lyteMenuSelection {
+    background: #d7e9ff;
+}
+
+.lyteFontLibrarySectionHeader {
+    flex-grow: 1;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    padding: 0 0 0 10px;
+}
+
+.lyteFontLibraryFooterAction {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 0 5px;
+    text-transform: uppercase;
+}
+
+.lyteFontLibrarySectionHeader::after,
+.lyteFontLibraryMyFontsFooter .lyteFontLibrarySectionHeader::after {
+    content: '';
+    position: static;
+    height: 1px;
+    background: transparent;
+    flex: 1;
+    border-bottom: 1px solid #e8e8e8;
+    margin: 0 5px 0 5px;
+}
+
+.lyteFontLibraryFontRow {
+    border-bottom: 1px solid #efefef;
+    padding: 10px;
+}
+
+.lyteFontLibraryFontRow.lyteMyFont .lyteFontLibraryFontName {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.lyteFontLibraryModalOpen .lyteModal,
+.lyteFontLibraryModalWrapper .lyteModal {
+    border: none;
+}
+
+.lyteFontLibraryFontRow.lyteMyFont .lyteFontLibraryFontName::after {
+    content: '\2713';
+    color: #000;
+    font-weight: 700;
+    display: inline-block;
+    margin: 0 8px;
+}
+
+.lyteFontLibraryVariantChevron {
+    display: block;
+}
+
+.lyteFontLibraryNavItem {
+    font-size: 14px;
+}
+
+.lyteFontLibraryNavItem:hover {
+    background-color: #efefef;
+}
+
+.lyteFontLibraryInfoToggle {
+    display: block;
+    width: 16px;
+    height: 17px;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -200px -10px;
+    cursor: pointer;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    border: none;
+}
+
+.lyteFontLibraryInfoToggle.is-active {
+    background-position: -232px -10px;
+}
+
+.lyteFontLibraryPreview {
+    font-size: 24px;
+}
+
+.lyteFontLibraryHeader {
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0px;
+        left: 0px;
+        width: 5px;
+        height: 40px;
+        background: #4190f2;
+    }
+}
+
+.lyteFontLibraryDetailsControls {
+    display: grid;
+    grid-template-columns: 8fr 1fr;
+    padding: 15px 0;
+    align-items: center;
+}
+
+.lyteFontLibraryDetailsTitle {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+.lyteFontLibraryDetails {
+    width: 340px;
+    padding: 20px 16px;
+    display: block;
+}
+
+.lyteFontLibraryDetailsHeader {
+    display: block;
+}
+.lyteFontLibraryDetailsHeader + lyte-input.vertical {
+    width: 100%;
+    height: 100%;
+}
+.lyteFontLibraryDetailsHeader  + .lyteField {
+    border: none;
+}
+.lyteFontLibraryDetailsHeader  + .lyteField:hover {
+    border: none;
+}
+
+.lyteFontLibraryClose {
+    display: block;
+    width: 17px;
+    height: 15px;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -150px -13px;
+    cursor: pointer;
+}
+
+.lyteFontLibraryAaToggle,
+.lyteFontLibraryAaPanelAa {
+    display: block;
+    width: 17px;
+    height: 15px;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -174px -12px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.lyteFontLibraryInfoPanelIcon {
+    display: block; 
+    width: 16px;
+    height: 17px;
+    border: none;
+    background-image:url(../images/lyte_ui_Font.svg);
+    background-position: -232px -10px;
+    cursor: pointer;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.lyteFontLibraryInfoValue {
+    font-size: 12px;
+}
+
+.lyteFontLibraryInfoLabel {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.lyteFontLibrarySidebar {
+    overflow: auto;
+
+    & .lyteInputBox .lyteField {
+        & input {
+            padding: 7px 10px 7px 25px;
+            background: #fff;
+        }
+
+        & .searchIcon {
+            left: 5px;
+        }
+    }
+}
+
+.lyteFontLibraryModal lyte-modal-content, .lyteFontLibraryModal .lyteModalContent, .lyteFontLibraryContent {
+    height: unset;
+}
+
+.lyteFontLibraryContent::after {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 5px;
+    height: 100%;
+    background: #494d50;
+}
+
+.lyteFontLibraryAaPanelBody {
+    overflow: hidden;
+}
+
+.lyteFontLibraryAaRow {
+    position: relative;
+    align-items: center;
+}
+
+.lyteFontLibraryAaRow::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    width: 80px;
+    height: 100%;
+    top: 0;
+    right: 0;
+    background-image: linear-gradient(to left, #fff, #fff9);
+}
+
+.lyteFontLibraryAaSample {
+    white-space: nowrap;
+    overflow: hidden;
+    cursor: default;
+}
+
+.lyteFontLibraryRemoveIcon {
+    width: 18px;
+    height: 18px;
+    border-radius: none;
+    border: none;
+    color: none;
+    font-size: none;
+    line-height: none;
+    text-align: none;
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.15s ease;
+    flex-shrink: 0;
+}
+
+.lyteFontLibraryAaBack {
+    position: absolute;
+    top: 50%;
+    left: -30px;
+    border-radius: 0 50px 50px 0;
+    height: 75px;
+    width: 50px;
+    transform: translate(30px, -50%);
+    background: transparent;
+}
+
+.lyteFontLibraryAaControls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#lyteFontLibSidebarInput-0 {
+    position: sticky;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+}
+
+.lyteFontLibraryNavItem:first-child {
+    position: sticky;
+    top: 40px;
+    left: 0px;
+    z-index: 2;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    border-radius: 0;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+}
+
+.lyteFontLibraryLanguage {
+    position: sticky;
+    bottom: 10px;
+    left: 0px;
+    z-index: 2;
+    background: #fff;
+    padding-top: 10px;
+    border-top: 1px solid #d5d5d5;
+}
+
+.lyteFontLibraryLanguage .lyteFontLibraryLanguageDropdown {
+    width: 100%;
+    & lyte-drop-button {
+        background: #f5f5f5;
+    }
+}
+
+
+
+.lyteInputBox.lyteInputFocus .lyteField {
+    border: 1px solid #d6d6d6;
+}

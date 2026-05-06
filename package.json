@@ -1,0 +1,23 @@
+{
+    "name": "Precision_Curator",
+    "version": "1.0.0",
+    "description": "Description for Precision_Curator goes here",
+    "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+   
+    "dependencies" : {
+      "@zoho/lyte" : "3.1.0",
+      "@zoho/lyte-dom": "2.0.10"
+    },
+    "devDependencies" : {
+      "@zoho/lyte-ui-component": "3.123.5"
+    },
+    "addons": [
+        "@zoho/lyte-ui-component"
+    ]
+  
+}
+  

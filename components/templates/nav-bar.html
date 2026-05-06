@@ -1,0 +1,24 @@
+<template tag-name="nav-bar">
+    <div class="header">
+        <div class="heading">Precision Curator</div>
+        <div class="sub-headings">
+            <lyte-nav class="nav-links">
+                <template is="for" items="{{navLinks}}" item="link">
+                <lyte-nav-item class="nav-item">
+                    <link-to lt-prop-route="{{link.route}}">{{link.label}}</link-to>
+                </lyte-nav-item>
+            </template>
+            </lyte-nav>
+        </div>
+    </div>
+
+    <div class="head-last">
+        <lyte-search type="text" lt-prop-placeholder="Search pipeline..." class="search"
+            oninput="{{action('searchByName', event)}}">
+        </lyte-search>
+        <i class="fa-regular fa-bell"></i>
+        <i class="fa-solid fa-gear"></i>
+        <img src="/components/images/profile.jpg" alt="Profile" class="pro-img">
+    </div>
+
+</template>

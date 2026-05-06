@@ -1,0 +1,121 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: Precision Curator
+      - generic [ref=e8]:
+        - link "Dashboard" [ref=e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "Contacts" [ref=e12] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "Pipeline" [active] [ref=e14] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "Analytics" [ref=e16] [cursor=pointer]:
+          - /url: javascript:void(0)
+    - generic [ref=e17]:
+      - generic [ref=e18]: 
+      - generic [ref=e19]: 
+      - img "Profile" [ref=e20]
+  - generic [ref=e21]:
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - img "Logo Image" [ref=e27]
+          - generic [ref=e28]:
+            - heading "Alexandra Vane" [level=1] [ref=e29]
+            - generic [ref=e30]:
+              - paragraph [ref=e31]: Chief Strategy Officer at Neotech Global
+              - generic [ref=e32] [cursor=pointer]: HIGH VALUE
+        - generic [ref=e33]:
+          - generic [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: 
+            - generic [ref=e36]: Email
+          - generic [ref=e37] [cursor=pointer]:
+            - generic [ref=e38]: +
+            - generic [ref=e39]: New Note
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - paragraph [ref=e43]: CONTACT METADATA
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: Email Address
+              - paragraph [ref=e46]: alexandra.v@neotach.com
+            - generic [ref=e47]:
+              - paragraph [ref=e48]: Phone Number
+              - paragraph [ref=e49]: +1 (555) 012-9984
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: Location
+              - paragraph [ref=e52]: San Francisco, CA
+            - generic [ref=e53]:
+              - paragraph [ref=e54]: Timezone
+              - paragraph [ref=e55]: PST (UTC-8)
+            - generic [ref=e56]:
+              - paragraph [ref=e57]: Relationship Manager
+              - generic [ref=e58]:
+                - img "Relationship Manager" [ref=e59]
+                - paragraph [ref=e60]: Marcus Chen
+          - generic [ref=e61]:
+            - paragraph [ref=e62]: SOCIAL PRESENCE
+            - generic [ref=e63] [cursor=pointer]:
+              - generic [ref=e65]: 
+              - generic [ref=e67]: 
+              - generic [ref=e69]: 
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e73]: Associated Deals
+              - link "View All Pipeline" [ref=e75] [cursor=pointer]:
+                - /url: /pipeline
+            - generic [ref=e76]:
+              - generic [ref=e77]:
+                - generic [ref=e78]:
+                  - paragraph [ref=e80]: NEGOTIATION
+                  - paragraph [ref=e82]: $1.2M
+                - generic [ref=e83]:
+                  - paragraph [ref=e84]: Cloud Infrastructure Scale-up
+                  - paragraph [ref=e85]: "Expected Close: Oct 24, 2024"
+              - generic [ref=e86]:
+                - generic [ref=e87]:
+                  - generic [ref=e88]: DISCOVERY
+                  - generic [ref=e89]: $450k
+                - generic [ref=e90]:
+                  - paragraph [ref=e91]: Global Security Audit Phase II
+                  - paragraph [ref=e92]: "Expected Close: Dec 12, 2024"
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - heading "Communication Timeline" [level=2] [ref=e95]
+              - generic "Sort by Date" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]: 
+            - generic [ref=e98]:
+              - generic [ref=e99]:
+                - generic [ref=e101]: 
+                - generic [ref=e102]:
+                  - generic [ref=e103]:
+                    - 'heading "Follow-up: Q4 Strategy Review" [level=3] [ref=e104]'
+                    - generic [ref=e105]: Yesterday, 2:45 PM
+                  - paragraph [ref=e106]: Alexandra expressed interest in expanding the scope of the infrastructure project to include the EMEA region. Need to draft a revised proposal by Friday.
+                  - generic [ref=e107]:
+                    - generic [ref=e108]: Email Outbound
+                    - generic [ref=e109]: "Project: CloudScale"
+              - generic [ref=e110]:
+                - generic [ref=e112]: 
+                - generic [ref=e113]:
+                  - generic [ref=e114]:
+                    - heading "Inbound Discovery Call" [level=3] [ref=e115]
+                    - generic [ref=e116]: Oct 18, 10:15 AM
+                  - paragraph [ref=e117]: "\"We are looking for a partner who can manage the transition without downtime. Reliability is our #1 KPI.\""
+                  - generic [ref=e118]:
+                    - generic [ref=e119]:
+                      - img "Person" [ref=e120]
+                      - img "Person" [ref=e121]
+                    - generic [ref=e122]: Alexandra & Marcus (14 mins)
+              - generic [ref=e123]:
+                - generic [ref=e125]: 
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - 'heading "Private Note: Budget Sensitivity" [level=3] [ref=e128]'
+                    - generic [ref=e129]: Oct 15, 4:00 PM
+                  - paragraph [ref=e130]: Budget approval is currently with the CFO. Alexandra is an advocate but we need to demonstrate clear ROI over 24 months to secure the signature.
+            - generic [ref=e131] [cursor=pointer]: Load Older Activities
+      - generic:
+        - dialog "lyte popover"
+    - text:           

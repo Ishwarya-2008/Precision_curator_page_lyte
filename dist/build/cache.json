@@ -1,0 +1,324 @@
+{
+ "CSLDMap": {
+  "data-store/models/application.js": [],
+  "app.js": [
+   "routes/index.js",
+   "components/javascript/dashboard-page.js",
+   "components/javascript/data-comp.js",
+   "components/javascript/nav-bar.js",
+   "components/javascript/pipeline-content.js",
+   "components/javascript/pipeline-page.js",
+   "components/javascript/popup-overlay.js",
+   "router.js"
+  ],
+  "app.css": []
+ },
+ "RCSLDMap": {
+  "routes/index.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/dashboard-page.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/data-comp.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/nav-bar.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/pipeline-content.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/pipeline-page.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "components/javascript/popup-overlay.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  },
+  "router.js": {
+   "keys": [
+    "app.js"
+   ],
+   "json": [
+    "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator"
+   ]
+  }
+ },
+ "hashVal": {
+  "errors": [],
+  "imports": [],
+  "build/build.js": "85866e3df8a87abb227153dca05e8fea",
+  "dist/build/buildConf.json": "9509717abbfbf52ea741869e3d42cbb6",
+  "router.js": "50e59bb1c228c14c7b8638b9abca6242",
+  "package.json": "edcc6b6be0162a89ed70675430a88072",
+  "index.html": "85e22210446ad5fed350c48815bac4e4",
+  "lyte-polyfills.js": "b84f85f1e89af318181bd2ac4f84f4b7",
+  "pipeline-data.json": "65fb405527aeae39cec7949de39b6c96",
+  "node_modules/@zoho/lyte/build/Dockerfile": "30774b59fd9c1539a7f36e74113b1f21",
+  "node_modules/@zoho/lyte-dom/lyte-dom-migrate.js": "20dceeae6cdec28b841363b91f0ba026",
+  "node_modules/@zoho/lyte/build/ant.properties": "2b8a571fe50e00b0062564f5174f78ec",
+  "node_modules/@zoho/lyte-dom/lyte-dom-migrate.min.js": "6b86615556e923231383b02f4c9ab019",
+  "node_modules/@zoho/lyte/build/build.xml": "e57544b305a7fa37b9611d65ae0b272a",
+  "node_modules/@zoho/lyte-dom/lyte-dom.js": "16f2a3309188d1cb07c04e9cf8988a3a",
+  "node_modules/@zoho/lyte/build/post-publish.js": "61c8a4fdbf1518171b83bede45e6e1db",
+  "node_modules/@zoho/lyte-dom/lyte-dom.min.js": "4e8aa7d44be7cde25c30c243a3540a19",
+  "node_modules/@zoho/lyte/build/prepublish.js": "04f36053a204cadcc4f376b1b1ccb2ed",
+  "node_modules/@zoho/lyte/build/publish.js": "ee12bcc13db45ef7519ceb6d10f462e9",
+  "node_modules/@zoho/lyte/build": "d4024c5ea9852a3ca17fb40605a3bace",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-ajax.js": "4511b4417d4d19d578c56c7f89136d74",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-ajax.min.js": "a8d332689d8d729010410b710ed17f8a",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-events.js": "79d54eeaa52991ca7222b3e240aeac06",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-events.min.js": "d848df7588fab61d4598e08000836455",
+  "node_modules/@zoho/lyte/component/lyte-c-es5.js": "a8fa356f661b095b0f486f942838fc92",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-traversal.js": "c502063abb768741e4f631ac519a905b",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-traversal.min.js": "36ea9708862cc9597ad23ae974e04286",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-utils.js": "7894f7966e8d88a7f55bb757043abd66",
+  "node_modules/@zoho/lyte/component/lyte-c-es5.min.js": "7e2a3ed14588389eb82f56d4defc4211",
+  "node_modules/@zoho/lyte-dom/modules/lyte-dom-utils.min.js": "f54b3992d4ca821bf23d978f3093ee78",
+  "node_modules/@zoho/lyte-dom/modules": "ec10dd1757c418cc0fc511079a4f44a3",
+  "node_modules/@zoho/lyte-dom/package.json": "3081bbe1d97cc9ef312136bed310a572",
+  "node_modules/@zoho/lyte-dom": "70265601e47d551ab223c30a8ab461ed",
+  "node_modules/@zoho/lyte/component/lyte-c-ssr-es5.js": "cce5ae6ae7fb8ef9a3e1dba38279bc2f",
+  "node_modules/@zoho/lyte/component/lyte-c-ssr-es5.min.js": "9b09d27d2430036d0053203ed24616be",
+  "node_modules/@zoho/lyte/component/lyte-c-ssr.js": "599a81891c84f36cafad0c2f10e6945e",
+  "node_modules/@zoho/lyte/component/lyte-c-ssr.min.js": "69b1e5b5396c653e98351b5529bccf8b",
+  "node_modules/@zoho/lyte/component/lyte-c.js": "d46d44866403c099ebced4a0f9f639f0",
+  "node_modules/@zoho/lyte/component/lyte-c.min.js": "18197b6edde422c7ed4313f1568278c4",
+  "node_modules/@zoho/lyte/component": "94690f5bfaf71d89dd859ecc8537890d",
+  "node_modules/@zoho/lyte/cs/lyte-cs-es5.js": "10bf9daffcd8936b9dc35df9489fb511",
+  "node_modules/@zoho/lyte/cs/lyte-cs-es5.min.js": "2206bbb98778d323b551ccb03a77c5da",
+  "node_modules/@zoho/lyte/cs/lyte-cs-ssr-es5.js": "bf6d6652c8c162f5b83759360c6d9d77",
+  "node_modules/@zoho/lyte/cs/lyte-cs-ssr-es5.min.js": "d23a5758e2f0f9d0b85bde9441be9fa8",
+  "node_modules/@zoho/lyte/cs/lyte-cs-ssr.js": "10577191f692a28cfb8887c4154e5e69",
+  "node_modules/@zoho/lyte/cs/lyte-cs-ssr.min.js": "b6639232f8c9b9929ffe74c65c562a42",
+  "node_modules/@zoho/lyte/cs/lyte-cs.js": "80a1810cfd1e0a759d56b2a9df90ca86",
+  "node_modules/@zoho/lyte/cs/lyte-cs.min.js": "0763f0e58f3238a9d2bba644d55bac29",
+  "node_modules/@zoho/lyte/cs": "166231aa8c3e46c1b3488cee5cb1151f",
+  "node_modules/@zoho/lyte/custom-elements-es5-adapter.js": "79106fd9b808b3bbd70d54b934850301",
+  "node_modules/@zoho/lyte/custom-elements.min.js": "efe33d8974196523d0e98178754f5b3d",
+  "node_modules/@zoho/lyte/data/lyte-d-es5.js": "775081e85604d9faac65d6a2549e73bb",
+  "node_modules/@zoho/lyte/data/lyte-d-es5.min.js": "b2399303e70184127b9a834eb5a1a0aa",
+  "node_modules/@zoho/lyte/data/lyte-d.js": "baff668dfa5c7083900517d59fb134e8",
+  "node_modules/@zoho/lyte/data/lyte-d.min.js": "d00a8e692ace3b23ef82b89abdcc2603",
+  "node_modules/@zoho/lyte/data/lyte-idb-worker.js": "83936f04e12856d737f79c9658b2d1a9",
+  "node_modules/@zoho/lyte/data/lyte-idb-worker.min.js": "7593bffeffbff8a2798c5faddb865ddd",
+  "node_modules/@zoho/lyte/data/lyte-idb.js": "799b4d63f790f64861de79103ac55f9c",
+  "node_modules/@zoho/lyte/data/lyte-idb.min.js": "9fa363d32e5d2334374471b4b278f3d9",
+  "node_modules/@zoho/lyte/data": "b147b86d8a88c98cf22e0bb70e0f49ac",
+  "node_modules/@zoho/lyte/lyte-compile-advanced.js": "f08de53a564d271152516af24795d045",
+  "node_modules/@zoho/lyte/lyte-compile-fast-advanced.js": "6cb3b73a8f50476601d6a23f4355d413",
+  "node_modules/@zoho/lyte/lyte-compile-fast.js": "62940de358b613cd978bebff668f49a2",
+  "node_modules/@zoho/lyte/lyte-compile.js": "47933058159a8d0afa98cbd09b8e905f",
+  "node_modules/@zoho/lyte/lyte-es5.js": "7fb78134ad5c37b64a79920a8a0747ca",
+  "node_modules/@zoho/lyte/lyte-es5.min.js": "ecd26556e51a0b69afbe28b1a31365d7",
+  "node_modules/@zoho/lyte/lyte-ide-override.js": "341821b8efef01f9edc043e3d3a6b93e",
+  "node_modules/@zoho/lyte/lyte-ssr-es5.js": "413babfa3a39cc75c280794f701f8f0b",
+  "node_modules/@zoho/lyte/lyte-ssr.js": "8de8e326fe420412dad4727a41b1cd00",
+  "node_modules/@zoho/lyte/lyte-ssr.min.js": "54c54cb5d708508754fad0c1458e2c89",
+  "node_modules/@zoho/lyte/lyte-widget-in-parent.js": "ea024f6e577a20d480667ae0f6e45475",
+  "node_modules/@zoho/lyte/lyte-widget.js": "ae9b803bcd241ff25500a74a71d3f72e",
+  "node_modules/@zoho/lyte/lyte.js": "776a5975b3f15ceb1ba75740822fda71",
+  "node_modules/@zoho/lyte/lyte.min.js": "1ef4bc32c31bbba372b1d205419198c4",
+  "node_modules/@zoho/lyte/package.json": "503cb3742f0cab4dd10fdffe8e7d03eb",
+  "node_modules/@zoho/lyte/polyfill-bundle.js": "41fd1111631f3ef5175d402f57521f68",
+  "node_modules/@zoho/lyte/rc/lyte-rc-es5.js": "8e18503e6010154b75d5a65df7e4bc06",
+  "node_modules/@zoho/lyte/rc/lyte-rc-es5.min.js": "a9430ee22e1db5e46b8f3ec2903fdeeb",
+  "node_modules/@zoho/lyte/rc/lyte-rc-ssr-es5.js": "6123f8c7217227707f63a2fa5b366f16",
+  "node_modules/@zoho/lyte/rc/lyte-rc-ssr-es5.min.js": "596183eb779c23fc4f2ab803bc8b2131",
+  "node_modules/@zoho/lyte/rc/lyte-rc-ssr.js": "02bb46dbcafe855548693917a32a7de6",
+  "node_modules/@zoho/lyte/rc/lyte-rc-ssr.min.js": "1f7f5e14d078150399b8dd3d7d1ff7b6",
+  "node_modules/@zoho/lyte/rc/lyte-rc.js": "c53e0e7dde4f1238f1304e81def24032",
+  "node_modules/@zoho/lyte/rc/lyte-rc.min.js": "83c26e9025fe5129f4956cd951738092",
+  "node_modules/@zoho/lyte/rc": "db65102ef028b83c92838cc8fae28d8e",
+  "node_modules/@zoho/lyte/router/lyte-r-es5.js": "e4d37ccb8ee33c2d342187604e7cce23",
+  "node_modules/@zoho/lyte/router/lyte-r-es5.min.js": "8a4875859995705c551a40c416a55353",
+  "node_modules/@zoho/lyte/router/lyte-r.js": "66c7212b78fa3520a94ef53467ec8fe6",
+  "node_modules/@zoho/lyte/router/lyte-r.min.js": "5af8433e3ff6fccc89f645674577f504",
+  "node_modules/@zoho/lyte/router": "f780db0eb964b100e0cc8da15a06c1af",
+  "node_modules/@zoho/lyte/security/security.js": "ae696da277174da2f1495e914e358991",
+  "node_modules/@zoho/lyte/security": "b4881bfebd9b66944e801cec65ca753c",
+  "node_modules/@zoho/lyte/temp-lyte-widget-frame.js": "8da25002ec5edeb30f317f3ae301a579",
+  "node_modules/@zoho/lyte/temp-lyte-widget-parent.js": "011dc8f847240adf6a74d333a97ac920",
+  "node_modules/@zoho/lyte/template.min.js": "b2ce593313387e949015ab8514ad6884",
+  "node_modules/@zoho/lyte/test.json": "505b15e359beee394e36324b18826f6e",
+  "node_modules/@zoho/lyte/transition-map.js": "cc7f4d119175be30d412050de346344f",
+  "node_modules/@zoho/lyte": "a77131243dd36c076815ac09eedbc4e7",
+  "build/bower-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "routes/index.js": "032eea9f693d28017b03eb238705d343",
+  "routes": "f95a69bf0207d2a80222fe3d848c0844",
+  "build/routes-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "components/images/logo.jpg": "26238091c86fc8cbffd07d9d655ea5cf",
+  "components/images/man1.jpg": "07d4cfb0487283ba3066cad0663b1bea",
+  "components/images/man2.jpg": "38458078b106b11624335dadf4989363",
+  "components/images/manager.jpg": "ab1ea9bd87c6ec92b66552de83ddf6ea",
+  "components/images/per1.jpg": "1cf3fec3d0886973eabd78ee43090ecd",
+  "components/images/per2.jpg": "250627487ad2d7d5ee7f416992a86f24",
+  "components/images/per3.jpg": "db635d57f811a240abe6db6abc7c36dd",
+  "components/images/per4.jpg": "dfcb64657caba09eaf1a119402cad516",
+  "components/images/per5.jpg": "562f019bd2fc633964b9a8622daa98fd",
+  "components/images/per6.jpg": "dea9ed20cb9ac8219dba89ddd837aa0a",
+  "components/images/per7.jpg": "2b5f1d3ff0aec823e2be5d78bb6ab849",
+  "components/images/per8.jpg": "92a1e5b768ed6389a0a43bcf8203f185",
+  "components/images/profile.jpg": "92729de90dc05fef40b827692774d259",
+  "components/images": "90a9f50a8a41e89ecf399b44fb2310bc",
+  "components/javascript/dashboard-page.js": "a965e4461af3bee06d4ea7a7a18df009",
+  "components/javascript/data-comp.js": "c559e0cb9bc779b134d23e336b1f7bdb",
+  "components/javascript/nav-bar.js": "dfb90f2fc9d175ae7c7a7100ba17f62a",
+  "components/javascript/pipeline-content.js": "dedc50c4e334c6b739239d05ad63e45e",
+  "components/javascript/pipeline-page.js": "d1c9b62eb9d158f502fa595e8d950fd0",
+  "components/javascript/popup-overlay.js": "23f04dba83d1c4bd222a627d9efdf14a",
+  "components/javascript": "e81f2616a25b8e571e0fb3275c047ea1",
+  "components/templates/dashboard-page.html": "182347694b82de004f2f721c62497b0e",
+  "components/templates/data-comp.html": "a88fcccb94da8d92e9e5fdddbdd45251",
+  "components/templates/nav-bar.html": "3049249450c6cfb577717c39e4628ac7",
+  "components/templates/pipeline-content.html": "59c4d776a6fa5ac8122a6c2951e823fb",
+  "components/templates/pipeline-page.html": "2e51486cb38980deedb4439f87d4dbbe",
+  "components/templates/popup-overlay.html": "9db57470fab71034431ea0266ecc9231",
+  "components/styles/dashboard-page.css": "cf666d8a6d417301204d124c8c1a2655",
+  "components/styles/data-comp.css": "8482b3279f81ff6945c3fc3667006cb3",
+  "components/styles/pipeline-content.css": "be8009c14a81cb03fea24b2bd0d3f462",
+  "components/styles/nav-bar.css": "43e8601eeb0d2ef1d7578fb76d0bcf08",
+  "components/styles/pipeline-page.css": "61016564e587a22580a533d4b5d53e80",
+  "components/styles/popup-overlay.css": "4b8a04f984cf94fc880b8921f7bad915",
+  "build/components-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "data-store/adapters/application.js": "d41d8cd98f00b204e9800998ecf8427e",
+  "data-store/serializers/application.js": "d41d8cd98f00b204e9800998ecf8427e",
+  "build/models-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "components/helpers": "d41d8cd98f00b204e9800998ecf8427e",
+  "build/helpers-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "build/mixins-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "build/services-min-conf.json": "d41d8cd98f00b204e9800998ecf8427e",
+  "node_modules/@zoho/lyte-ui-component/package.json": "5aa2f0a802a0cd6d823a9b7df6fe38e5",
+  "node_modules/@zoho/lyte-ui-component/_cliOutput/build/log.txt": "5778687d69601aa9b02d473790778420"
+ },
+ "keyMappings": {
+  "$store": [
+   "data-store/models/application.js"
+  ],
+  "/home/ish-zstk410/Desktop/Lyte-Works/Precision_Curator": [
+   "app.js"
+  ],
+  "autoBundlingCss": [
+   "app.css"
+  ]
+ },
+ "ignoreList": [
+  "routes",
+  "components",
+  "bower_components",
+  "mixins",
+  "data-store/models",
+  "data-store/adapters",
+  "data-store/serializers",
+  "build",
+  "data-store",
+  "node_modules",
+  "rules",
+  "package-lock.json",
+  "addons",
+  "engines",
+  "in-repo-addons",
+  "templateWithOldSyntax",
+  "dist"
+ ],
+ "info": {
+  "cliVersion": "3.6.22",
+  "outputPath": "dist",
+  "mode": "development",
+  "cliLocation": "/home/ish-zstk410/.npm-global/lib/node_modules/@zoho/lyte-cli"
+ },
+ "componentMapping": {
+  "app": {
+   "popup-overlay": {
+    "components": [
+     "lyte-popover",
+     "lyte-popover-footer",
+     "lyte-button",
+     "lyte-popover-content",
+     "lyte-input",
+     "lyte-dropdown",
+     "lyte-drop-box",
+     "lyte-drop-body",
+     "lyte-drop-item",
+     "lyte-popover-header"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   },
+   "nav-bar": {
+    "components": [
+     "lyte-search",
+     "lyte-nav",
+     "lyte-nav-item"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   },
+   "pipeline-page": {
+    "components": [
+     "pipeline-content",
+     "nav-bar"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   },
+   "data-comp": {
+    "components": [
+     "popup-overlay",
+     "lyte-button"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   },
+   "pipeline-content": {
+    "components": [
+     "lyte-button"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   },
+   "dashboard-page": {
+    "components": [
+     "nav-bar"
+    ],
+    "helpers": [],
+    "defaultComponents": []
+   }
+  }
+ }
+}

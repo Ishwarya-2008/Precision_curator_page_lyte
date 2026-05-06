@@ -1,0 +1,606 @@
+pipeline-content {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 25px;
+    font-family: "Inter", sans-serif;
+    background-color: #f5f7fa;
+    overflow-y: auto;
+}
+
+.pipeline {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sales {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sales h3 {
+    font-size: 34px;
+    width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.activity {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 19px;
+    color: rgba(66, 71, 80, 1);
+}
+
+.activity p {
+    width: 400px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.btns {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+}
+
+.btns div:hover {
+    background-color: rgba(0, 52, 102, 0.05);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.sort-button {
+    width: 190px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 1);
+    font-size: 17px;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+}
+
+.icons {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 5px;
+    cursor: pointer;
+    position: relative;
+    padding: 0;
+}
+
+.fa-solid.fa-sort-up,
+.fa-solid.fa-sort-down {
+    color: rgba(66, 71, 80, 1);
+    font-size: 17px;
+}
+
+.fa-solid.fa-sort-down {
+    position: absolute;
+    display: block;
+    top: -12px;
+}
+
+.fa-solid.fa-sort-up {
+    position: absolute;
+    display: block;
+    top: -6px;
+}
+
+.filter-btn p {
+    width: 50px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sort-button p {
+    width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.deals1 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-height: 630px;
+    overflow-y: auto;
+}
+
+.deals::-webkit-scrollbar {
+    width: 5px;
+}
+
+.deals::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.col-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 12px;
+}
+
+.pros-col,
+.qual-col,
+.pro-col,
+.nego-col,
+.close-col {
+    flex: 1;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.pros i {
+    color: rgba(115, 119, 129, 1);
+    font-size: 10px
+}
+
+.pro i {
+    color: rgba(183, 200, 225, 1);
+    font-size: 10px;
+}
+
+.qual i {
+    color: #184a81;
+    font-size: 10px;
+}
+
+.nego i {
+    color: rgba(0, 52, 102, 1);
+    font-size: 10px;
+}
+
+.close i {
+    color: rgba(104, 219, 169, 1);
+    font-size: 10px;
+}
+
+.pros,
+.qual,
+.pro,
+.nego,
+.close {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: 15px;
+    align-items: center;
+    color: rgba(115, 119, 129, 1);
+    font-weight: 400;
+}
+
+.num {
+    background: #eef2f6;
+    color: #374151;
+    font-size: 12px;
+    font-weight: 600;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.content {
+    width: 100%;
+    height: 100%;
+    min-height: 400px;
+    border-radius: 15px;
+    background-color: #f1f4f9;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.no-results {
+    color: #6b7280;
+    font-size: 14px;
+    text-align: center;
+    padding: 20px;
+}
+
+.tech,
+.lab {
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.qual-tech {
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 6px solid rgba(26, 75, 132, 1);
+}
+
+.nego-tech {
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 3px solid rgba(26, 75, 132, 1);
+}
+
+.core-btn {
+    background-color: rgba(234, 238, 242);
+    padding: 10px;
+    width: 100px;
+    font-size: 12px;
+    color: rgba(66, 71, 80, 1);
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.win-btn {
+    padding: 10px;
+    width: fit-content;
+    font-size: 12px;
+    color: rgb(87, 217, 159);
+    font-weight: 600;
+}
+
+.win-btn i {
+    color: rgb(87, 217, 159) !important;
+    margin-right: 5px;
+}
+
+.lose-btn {
+    padding: 10px;
+    width: fit-content;
+    font-size: 12px;
+    color: rgb(229, 62, 62);
+    font-weight: 600;
+}
+
+.lose-btn i {
+    color: rgb(229, 62, 62) !important;
+    margin-right: 5px;
+}
+
+.close-col .content .tech,
+.close-col .content .lab {
+    border-style: dashed;
+    border-width: 1.5px;
+    border-color: rgba(195, 198, 209, 1);
+}
+
+.cloud1 {
+    width: 270px;
+    color: rgba(23, 28, 31, 1);
+    font-size: 18px;
+    font-weight: 400;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: contents;
+}
+
+.value {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 10px;
+    font-size: 18px;
+    color: rgba(66, 71, 80, 1);
+    line-height: 30px;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.value p {
+    width: 140px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.amount {
+    font-size: 25px;
+    color: #04386B;
+    font-weight: 700;
+    font-family: "Manrope", sans-serif;
+}
+
+.per2 {
+    width: 40px;
+    height: 40px;
+    border-radius: 40%;
+}
+
+.high {
+    position: absolute;
+    right: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    background-color: rgba(133, 248, 196, 1);
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.pro-col .content .lab {
+    position: relative;
+}
+
+.bottom-content {
+    width:100%;
+    padding: 23px;
+}
+
+.health {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    font-family: "Manrope", sans-serif;
+}
+
+.health>div {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.forecast p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.forecast span {
+    font-size: 30px;
+    font-weight: 700;
+    color: #04386B;
+    font-family: "Manrope", "Inter", sans-serif;
+}
+
+.outer {
+    width: 100%;
+    height: 4px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 8px;
+}
+
+.inner {
+    width: 65%;
+    height: 100%;
+    background: #1d4ed8;
+    border-radius: 4px;
+}
+
+.probablity p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.probablity span {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0a1628;
+}
+
+.probablity .revenue {
+    font-size: 13px;
+    color: #10b981;
+    font-weight: 500;
+    margin: 0;
+    letter-spacing: 0;
+}
+
+.probablity .revenue i {
+    margin-right: 4px;
+    color: #10b981;
+}
+
+.avg p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #6b7280;
+    margin: 0;
+}
+
+.avg span {
+    font-size: 30px;
+    font-weight: 700;
+    color: #0a1628;
+}
+
+.avg p:last-child {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+.optional {
+    background: #0f2744 !important;
+    color: #ffffff;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.optional .text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.optional .text p {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+.optional .text h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.optional .text-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.optional .text-logo i {
+    font-size: 30px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 1024px) {
+    pipeline-content {
+        padding: 15px;
+    }
+
+    .sales h3 {
+        font-size: 26px;
+    }
+
+    .activity {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 16px;
+    }
+
+    .activity p {
+        width: 100%;
+    }
+
+    .sort-button {
+        width: 160px;
+        font-size: 15px;
+    }
+
+    .deals1 {
+        grid-template-columns: repeat(2, 1fr);
+        max-height: none;
+    }
+
+    .health {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cloud1 {
+        width: 100%;
+    }
+
+    .value p {
+        width: 100px;
+    }
+
+    .amount {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    pipeline-content {
+        padding: 10px;
+    }
+
+    .sales h3 {
+        font-size: 22px;
+        width: auto;
+    }
+
+    .activity {
+        font-size: 14px;
+    }
+
+    .sort-button {
+        width: 140px;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .deals1 {
+        grid-template-columns: 1fr;
+    }
+
+    .health {
+        grid-template-columns: 1fr;
+    }
+
+    .health > div {
+        padding: 16px 20px;
+    }
+
+    .forecast span,
+    .probablity span,
+    .avg span {
+        font-size: 24px;
+    }
+
+    .optional .text h2 {
+        font-size: 20px;
+    }
+
+    .bottom-content {
+        padding: 10px;
+    }
+}
+

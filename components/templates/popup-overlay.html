@@ -1,0 +1,59 @@
+<template tag-name="popup-overlay">
+    <lyte-popover lt-prop-origin-elem="#new-note-btn" lt-prop-show="{{lbind(showPopup)}}" lt-prop-type="box" lt-prop-wrapper-class="note-popover-center">
+        <template is="registerYield" yield-name="popover">
+
+            <lyte-popover-header>Add New Note</lyte-popover-header>
+            
+            <lyte-popover-content>
+                <div class="popup-body">
+                    <label>Title</label>
+
+                    <lyte-input id="note-title" lt-prop-appearance="box" lt-prop-placeholder="Enter note title"
+                        lt-prop-value="{{lbind(title)}}">
+                    </lyte-input>
+                    
+                    <label>Type</label>
+                    
+                    <lyte-dropdown id="note-type" lt-prop-selected="{{lbind(selectedType)}}" lt-prop-user-value="label"
+                        lt-prop-system-value="value" lt-prop-placeholder="Select Type" onchange="{{action('typeChanged', event)}}">
+                        <template is="registerYield" yield-name="yield">
+                            <lyte-drop-box>
+                                <lyte-drop-body>
+                                    <template is="for" items="{{noteTypes}}" item="item">
+                                        <lyte-drop-item data-value="{{item.value}}">
+                                            {{item.label}}
+                                        </lyte-drop-item>
+                                    </template>
+
+                                </lyte-drop-body>
+                            </lyte-drop-box>
+                        </template>
+                    </lyte-dropdown>
+
+                    <label>Description</label>
+
+                    <lyte-input id="note-description" lt-prop-appearance="box" lt-prop-placeholder="Enter note details"
+                        lt-prop-value="{{lbind(description)}}">
+                    </lyte-input>
+                    
+                    <label>Tags</label>
+                    
+                    <lyte-input id="note-tags" lt-prop-appearance="box" lt-prop-placeholder="e.g. Email Outbound"
+                        lt-prop-value="{{lbind(tags)}}">
+                    </lyte-input>
+                
+                </div>
+            </lyte-popover-content>
+
+            <lyte-popover-footer>
+                <lyte-button onclick="{{action('closeNotePopup')}}">
+                    <template is="registerYield" yield-name="text">Cancel</template>
+                </lyte-button>
+
+                <lyte-button lt-prop-appearance="primary" onclick="{{action('addNote')}}">
+                    <template is="registerYield" yield-name="text">Add Note</template>
+                </lyte-button>
+            </lyte-popover-footer>
+        </template>
+    </lyte-popover>
+</template>
